@@ -9,13 +9,23 @@
     <description>Гайды, лайфхаки и аналитика о трансферах из Минска в аэропорты ЕС, прохождении границы Беларусь–Литва и поездках по Европе. Опыт водителей ComfortLine с 2015 года.</description>
     <language>ru</language>
     <copyright>© ComfortLine</copyright>
-    <lastBuildDate>Sat, 31 Oct 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
     <ttl>1440</ttl>
     <image>
       <url>https://comfortline.by/favicon-512.png</url>
       <title>ComfortLine</title>
       <link>https://comfortline.by/</link>
     </image>
+
+    <item>
+      <title>Паспорт в телефоне: что ЕС согласовал для поездок через границу</title>
+      <link>https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B-%D0%B5%D1%81</link>
+      <guid isPermaLink="true">https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B-%D0%B5%D1%81</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <dcterms:modified>2026-12-05T00:00:00Z</dcterms:modified>
+      <category>Граница</category>
+      <description>Что известно о предварительном соглашении ЕС от 1 декабря 2026 года и что брать с собой в поездку из Минска в Варшаву, Вильнюс или Ригу.</description>
+    </item>
 
     <item>
       <title>Из ЕС в Беларусь на автомобиле: покупки, граница и параметры вашей поездки</title>
