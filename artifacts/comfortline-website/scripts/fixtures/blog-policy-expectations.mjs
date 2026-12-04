@@ -11,6 +11,7 @@ export const VISA_SLUG = "виза-свободный-въезд-в-белару
 // Preserve publication identity, not the order articles happen to appear in.
 // [RU slug, EN slug, social-image identity, original publication date]
 export const ARTICLE_IDENTITIES = [
+  ["польша-контроль-германия-литва", "poland-border-checks-germany-lithuania", "blog-poland-border-checks", "2026-12-05"],
   ["цифровые-проездные-документы-ес", "eu-digital-travel-app-border-checks", "blog-eu-digital-travel-app", "2026-12-05"],
   ["eu-belarus-shopping-by-car", "eu-belarus-shopping-by-car", "blog-eu-belarus-shopping-by-car", "2026-10-31"],
   [GUIDE_SLUG, "driving-to-belarus-by-car-2026-rules-checker", "blog-v-belarus-na-avtomobile-2026", "2026-10-16"],
