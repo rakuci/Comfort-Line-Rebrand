@@ -15,6 +15,7 @@ export type Block = (
   | { type: "table"; headers: string[]; rows: string[][] }
   | { type: "link"; href: string; label: string; description?: string }
   | { type: "img"; src: string; alt: string; caption?: string }
+  | { type: "warsawFares"; lang: "ru" | "en" }
   | { type: "liveQueue" }
   | { type: "borderChecker" }
   | { type: "shoppingEnquiry" }
@@ -496,15 +497,15 @@ export const ARTICLES: Article[] = [
     slugEn: "minsk-warsaw-transfer-price-2026",
     titleEn: "Minsk to Warsaw Transfer Price",
     descriptionEn:
-      "Private Minsk–Warsaw transfer prices are provided on request. Learn what affects the quote, what is included, booking terms and BYN settlement details.",
+      "Private Minsk–Warsaw transfers start at €399 per vehicle. Learn what affects the quote, what is included, booking terms and BYN settlement details.",
     ogSlug: "blog-stoimost-transfer-minsk-varshava",
     title: "Цена трансфера Минск — Варшава",
     description:
-      "Сколько стоит индивидуальный трансфер Минск — Варшава: цены на такси по запросу, что влияет на расчёт, что входит в стоимость и как заказать.",
+      "Сколько стоит индивидуальный трансфер Минск — Варшава: от 399 € за автомобиль, что влияет на расчёт, что входит в стоимость и как заказать.",
     intro:
-      "Индивидуальный трансфер Минск — Варшава — это поездка на отдельном автомобиле без попутчиков с подачей по адресу. Цена на такси предоставляется по запросу после уточнения деталей поездки.",
+      "Индивидуальный трансфер Минск — Варшава — это поездка на отдельном автомобиле без попутчиков с подачей по адресу. Начальный тариф — от 399 € за автомобиль в одну сторону.",
     dateISO: "2026-04-10",
-    dateModified: "2026-08-04",
+    dateModified: "2026-12-05",
     readingMin: 8,
     category: "Цены",
     tags: [
@@ -515,23 +516,19 @@ export const ARTICLES: Article[] = [
       "трансфер Варшава Минск",
     ],
     body: [
-      { type: "h2", text: "Цены на такси Минск — Варшава по запросу" },
+      { type: "warsawFares", lang: "ru" },
+      { type: "h2", text: "Вместимость автомобилей и багаж" },
       {
         type: "table",
-        headers: ["Класс", "Вместимость", "Багаж", "Цена"],
+        headers: ["Класс", "Вместимость", "Багаж"],
         rows: [
-          ["Легковой Эконом", "до 3 пассажиров", "до 2 чемоданов", "по запросу"],
-          ["Легковой Комфорт", "до 3 пассажиров", "до 2 чемоданов", "по запросу"],
-          ["Легковой Бизнес", "до 3 пассажиров", "до 2 чемоданов", "по запросу"],
-          ["Легковой VIP", "до 3 пассажиров", "до 2 чемоданов", "по запросу"],
-          ["Минивэн Комфорт", "до 8 пассажиров", "до 4 чемоданов", "по запросу"],
-          ["Минивэн Бизнес", "до 7 пассажиров", "до 4 чемоданов", "по запросу"],
+          ["Легковой Эконом", "до 3 пассажиров", "до 2 чемоданов"],
+          ["Легковой Комфорт", "до 3 пассажиров", "до 2 чемоданов"],
+          ["Легковой Бизнес", "до 3 пассажиров", "до 2 чемоданов"],
+          ["Легковой VIP", "до 3 пассажиров", "до 2 чемоданов"],
+          ["Минивэн Комфорт", "до 8 пассажиров", "до 4 чемоданов"],
+          ["Минивэн Бизнес", "до 7 пассажиров", "до 4 чемоданов"],
         ],
-      },
-      {
-        type: "info-notice",
-        text:
-          "Цена предоставляется по запросу после уточнения класса автомобиля, даты, адресов, пассажиров и багажа. Все расчёты и платежи производятся в белорусских рублях (BYN). Информация на странице не является публичной офертой. Окончательная стоимость, автомобиль и условия поездки должны быть подтверждены водителем ComfortLine до выезда.",
       },
       { type: "h2", text: "Что влияет на цену по запросу" },
       {
@@ -588,25 +585,21 @@ export const ARTICLES: Article[] = [
     ],
     categoryEn: "Pricing",
     introEn:
-      "A private Minsk–Warsaw transfer provides a dedicated vehicle with no shared passengers and door-to-door pickup. The taxi price is provided on request after the journey details are confirmed.",
+      "A private Minsk–Warsaw transfer provides a dedicated vehicle with no shared passengers and door-to-door pickup. One-way fares start at €399 per vehicle.",
     bodyEn: [
-      { type: "h2", text: "Private taxi prices from Minsk to Warsaw on request" },
+      { type: "warsawFares", lang: "en" },
+      { type: "h2", text: "Passenger and luggage capacity" },
       {
         type: "table",
-        headers: ["Class", "Capacity", "Luggage", "Price"],
+        headers: ["Class", "Capacity", "Luggage"],
         rows: [
-          ["Economy Sedan", "up to 3 passengers", "up to 2 suitcases", "on request"],
-          ["Comfort Sedan", "up to 3 passengers", "up to 2 suitcases", "on request"],
-          ["Business Sedan", "up to 3 passengers", "up to 2 suitcases", "on request"],
-          ["VIP Sedan", "up to 3 passengers", "up to 2 suitcases", "on request"],
-          ["Comfort Minivan", "up to 8 passengers", "up to 4 suitcases", "on request"],
-          ["Business Minivan", "up to 7 passengers", "up to 4 suitcases", "on request"],
+          ["Economy Sedan", "up to 3 passengers", "up to 2 suitcases"],
+          ["Comfort Sedan", "up to 3 passengers", "up to 2 suitcases"],
+          ["Business Sedan", "up to 3 passengers", "up to 2 suitcases"],
+          ["VIP Sedan", "up to 3 passengers", "up to 2 suitcases"],
+          ["Comfort Minivan", "up to 8 passengers", "up to 4 suitcases"],
+          ["Business Minivan", "up to 7 passengers", "up to 4 suitcases"],
         ],
-      },
-      {
-        type: "info-notice",
-        text:
-          "The price is provided on request after confirming the vehicle class, date, addresses, passenger count and luggage. All settlements and payments are made in Belarusian roubles (BYN). The information on this page does not constitute a public offer. The final price, vehicle and journey conditions must be approved by the ComfortLine driver before departure.",
       },
       { type: "h2", text: "What affects the requested price" },
       {

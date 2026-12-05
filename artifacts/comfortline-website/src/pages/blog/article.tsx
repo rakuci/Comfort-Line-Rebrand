@@ -1,3 +1,5 @@
+import { RouteFareTable } from "@/components/RouteFareTable";
+import { useFareRate } from "@/hooks/use-fare-rate";
 import { useRoute } from "wouter";
 import { motion } from "framer-motion";
 import { Calendar, Clock, ArrowLeft, ArrowRight, Tag, BookOpen, PhoneCall, AlertTriangle } from "lucide-react";
@@ -20,6 +22,11 @@ import {
   type Block,
 } from "@/data/blog-articles";
 import { SITE_URL, BUSINESS } from "@/seo/seo-config";
+
+function WarsawArticleFares({ lang }: { lang: "ru" | "en" }) {
+  const rate = useFareRate();
+  return <RouteFareTable lang={lang} cityRoute="/warsaw-transfer" from={lang === "ru" ? "Минск" : "Minsk"} to={lang === "ru" ? "Варшава" : "Warsaw"} rate={rate} />;
+}
 
 function renderBlock(block: Block, idx: number) {
   const inline = (text: string) => block.markdown ? <BlogInlineText text={text} /> : text;
@@ -155,6 +162,8 @@ function renderBlock(block: Block, idx: number) {
           )}
         </figure>
       );
+    case "warsawFares":
+      return <WarsawArticleFares key={idx} lang={block.lang} />;
     case "liveQueue":
       return <BorderQueueWidget key={idx} />;
     case "borderChecker":
