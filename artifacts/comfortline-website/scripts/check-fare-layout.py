@@ -34,7 +34,8 @@ with ThreadingHTTPServer(("127.0.0.1", 0), handler) as server, sync_playwright()
                     const cell = document.querySelector('table tbody td');
                     return cell?.innerText.replace(/[,\\s]/g, '').includes(expected + 'BYN');
                 }""", arg=str(byn))
-                assert f"€{euros}" in cell.inner_text()
+                expected_eur = f"{euros} €" if slug.startswith("трансфер") else f"€{euros}"
+                assert expected_eur in cell.inner_text()
                 assert page.locator("table").first.evaluate("""t =>
                     t.getBoundingClientRect().right <= innerWidth &&
                     [...t.querySelectorAll('td,th')].every(c => c.scrollWidth <= c.clientWidth + 1)
