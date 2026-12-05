@@ -152,9 +152,18 @@ export function validateRenderedBlogDocument(html, article, lang) {
       }
     }
     const tables = [...rendered.querySelectorAll("table")];
-    const sourceTables = body.filter((b) => b.type === "table");
+    const sourceTables = body.filter((b) => b.type === "table" || b.type === "warsawFares");
     assert.equal(tables.length, sourceTables.length, `${context}: table count drift`);
     for (let i = 0; i < tables.length; i++) {
+      if (sourceTables[i].type === "warsawFares") {
+        const prices = [...tables[i].querySelectorAll("tbody tr td")];
+        assert.equal(prices.length, 6, `${context}: expected six Warsaw fare classes`);
+        for (const price of prices) {
+          assert.match(price.textContent, /€/, `${context}: missing euro fare`);
+          assert.match(price.textContent, /BYN/, `${context}: missing BYN fare`);
+        }
+        continue;
+      }
       const visible = (s) => normalize(sourceTables[i].markdown ? s.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, "$1") : s);
       const rows = [...tables[i].querySelectorAll("tbody tr")].map((row) => [...row.querySelectorAll("td")].map((cell) => normalize(cell.textContent)));
       assert.deepEqual(rows, sourceTables[i].rows.map((row) => row.map(visible)), `${context}: table ${i + 1} differs from source`);
