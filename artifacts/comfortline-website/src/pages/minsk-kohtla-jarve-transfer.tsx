@@ -2,6 +2,7 @@ import { MapPin, ShieldCheck, Building2 } from "lucide-react";
 import { RouteLandingPage, type RoutePageData } from "./route-landing-page";
 
 const data: RoutePageData = {
+  showReverseBooking: true,
   ru: {
   badge: "Индивидуальный трансфер · Эстония",
   title: "Трансфер Минск — Кохтла-Ярве и Кохтла-Ярве — Минск",

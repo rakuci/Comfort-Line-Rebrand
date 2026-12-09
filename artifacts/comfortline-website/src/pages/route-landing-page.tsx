@@ -73,6 +73,8 @@ export interface RoutePageData {
   seo: RouteSeo;
   /** Show the regulatory disclaimer banner and an official-sources anchor section */
   disclaimerBanner?: boolean;
+  heroImage?: { src: string; altRu: string; altEn: string };
+  showReverseBooking?: boolean;
 }
 
 interface Props {
@@ -206,6 +208,12 @@ export function RouteLandingPage({ data }: Props) {
           </p>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4 leading-tight text-balance">{c.title}</h1>
           <p className="text-muted-foreground text-base md:text-lg max-w-2xl mb-10">{c.subtitle}</p>
+          {data.heroImage && (
+            <figure className="mb-8 overflow-hidden rounded-2xl border border-border">
+              <img src={data.heroImage.src} alt={isRu ? data.heroImage.altRu : data.heroImage.altEn} width={1200} height={675} loading="eager" fetchPriority="high" className="w-full h-auto object-cover" />
+              <figcaption className="px-3 py-2 text-xs text-muted-foreground">{isRu ? "Художественная иллюстрация маршрута" : "Artistic illustration of the route"}</figcaption>
+            </figure>
+          )}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
             {c.stats.map((s) => (
               <div key={s.label} className="bg-card border border-border rounded-xl p-4 overflow-hidden">
@@ -224,6 +232,11 @@ export function RouteLandingPage({ data }: Props) {
               {isRu ? "Забронировать трансфер" : "Book transfer"}
               <ArrowRight className="h-4 w-4" />
             </button>
+            {data.showReverseBooking && (
+              <button onClick={() => window.dispatchEvent(new CustomEvent("open-booking-modal", { detail: { prefilledFrom: c.prefilledTo, prefilledTo: c.prefilledFrom } }))} className="mt-3 sm:mt-0 sm:ml-3 inline-flex w-full sm:w-auto min-h-11 items-center justify-center gap-2 px-6 py-3.5 rounded-xl border border-primary text-primary font-bold text-sm hover:bg-primary/10 transition-colors">
+                {isRu ? "Обратный трансфер" : "Book reverse transfer"}
+              </button>
+            )}
           </div>
         </div>
       </div>

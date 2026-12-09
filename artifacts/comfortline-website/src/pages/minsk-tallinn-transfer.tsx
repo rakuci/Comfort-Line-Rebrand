@@ -2,10 +2,12 @@ import { MapPin, ShieldCheck, Building2 } from "lucide-react";
 import { RouteLandingPage, type RoutePageData } from "./route-landing-page";
 
 const data: RoutePageData = {
+  showReverseBooking: true,
+  heroImage: { src: "/img/estonia/minsk-tallinn-transfer.webp", altRu: "Минск и Таллин — художественная панорама городов и автомобиль для индивидуального трансфера", altEn: "Minsk and Tallinn artistic cityscape with a private chauffeur car" },
   ru: {
   badge: "Индивидуальный трансфер · Эстония",
   title: "Трансфер Минск — Таллин и Таллин — Минск",
-  subtitle: "Закажите индивидуальное такси Минск — Таллин или Таллин — Минск с водителем, от адреса до адреса. В городе доступны Таллиннский аэропорт (TLL), Старый город, паромный порт и деловой район Ülemiste. Маршрут и допуск транспорта согласуем до поездки.",
+  subtitle: "Закажите индивидуальное такси Минск — Таллин или Таллин — Минск с водителем, от адреса до адреса. В городе Таллинн доступны аэропорт (TLL), Старый город, паромный порт и деловой район Ülemiste. Маршрут и допуск транспорта согласуем до поездки.",
   stats: [
     {
       label: "Стоимость за автомобиль",
