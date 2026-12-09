@@ -30,6 +30,11 @@ const MinskKaunasAirportPage       = lazy(() => import("@/pages/minsk-kaunas-air
 const MinskVentspilsTransferPage   = lazy(() => import("@/pages/minsk-ventspils-transfer"));
 const MinskLiepajaTransferPage     = lazy(() => import("@/pages/minsk-liepaja-transfer"));
 const MinskJurmalaTransferPage     = lazy(() => import("@/pages/minsk-jurmala-transfer"));
+const MinskTallinnTransferPage = lazy(() => import("@/pages/minsk-tallinn-transfer"));
+const MinskTartuTransferPage = lazy(() => import("@/pages/minsk-tartu-transfer"));
+const MinskNarvaTransferPage = lazy(() => import("@/pages/minsk-narva-transfer"));
+const MinskParnuTransferPage = lazy(() => import("@/pages/minsk-parnu-transfer"));
+const MinskKohtlaJarveTransferPage = lazy(() => import("@/pages/minsk-kohtla-jarve-transfer"));
 const MinskDaugavpilsTransferPage  = lazy(() => import("@/pages/minsk-daugavpils-transfer"));
 const MinskRigaAirportPage         = lazy(() => import("@/pages/minsk-riga-airport"));
 const BlogIndexPage                = lazy(() => import("@/pages/blog/index"));
@@ -103,6 +108,16 @@ function Router() {
         <Route path="/трансфер-минск-лиепая" component={MinskLiepajaTransferPage} />
         <Route path="/minsk-jurmala-transfer" component={MinskJurmalaTransferPage} />
         <Route path="/трансфер-минск-юрмала" component={MinskJurmalaTransferPage} />
+        <Route path="/minsk-tallinn-transfer" component={MinskTallinnTransferPage} />
+        <Route path="/трансфер-минск-таллин" component={MinskTallinnTransferPage} />
+        <Route path="/minsk-tartu-transfer" component={MinskTartuTransferPage} />
+        <Route path="/трансфер-минск-тарту" component={MinskTartuTransferPage} />
+        <Route path="/minsk-narva-transfer" component={MinskNarvaTransferPage} />
+        <Route path="/трансфер-минск-нарва" component={MinskNarvaTransferPage} />
+        <Route path="/minsk-parnu-transfer" component={MinskParnuTransferPage} />
+        <Route path="/трансфер-минск-пярну" component={MinskParnuTransferPage} />
+        <Route path="/minsk-kohtla-jarve-transfer" component={MinskKohtlaJarveTransferPage} />
+        <Route path="/трансфер-минск-кохтла-ярве" component={MinskKohtlaJarveTransferPage} />
         <Route path="/minsk-daugavpils-transfer" component={MinskDaugavpilsTransferPage} />
         <Route path="/трансфер-минск-даугавпилс" component={MinskDaugavpilsTransferPage} />
         <Route path="/minsk-riga-airport" component={MinskRigaAirportPage} />

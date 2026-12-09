@@ -254,7 +254,7 @@ const ru: Translations = {
     toastTitle: "Заявка отправлена!",
     toastDesc: "Наш менеджер свяжется с вами в ближайшее время.",
     popularDestsLabel: "Популярные направления",
-    popularDests: ["Минск, Беларусь", "Аэропорт Минск-2 (MSQ)", "Вильнюс, Литва", "Варшава, Польша", "Рига, Латвия", "Брест, Беларусь", "Гродно, Беларусь", "Витебск, Беларусь"],
+    popularDests: ["Минск, Беларусь", "Аэропорт Минск-2 (MSQ)", "Вильнюс, Литва", "Варшава, Польша", "Рига, Латвия", "Таллин, Эстония", "Тарту, Эстония", "Нарва, Эстония", "Пярну, Эстония", "Кохтла-Ярве, Эстония", "Брест, Беларусь", "Гродно, Беларусь", "Витебск, Беларусь"],
   },
   services: {
     label: "Наши Услуги",
@@ -389,6 +389,7 @@ const ru: Translations = {
       { label: "Минск — Варшава (WAW)", href: "/трансфер-минск-варшава-шопен" },
       { label: "Минск — Варшава (Модлин)", href: "/трансфер-минск-варшава-модлин" },
       { label: "Минск — Каунас (KUN)", href: "/трансфер-минск-каунас-аэропорт" },
+      { label: "Минск — Таллин", href: "/трансфер-минск-таллин" },
       { label: "Минск — Рига (RIX)", href: "/трансфер-минск-рига-аэропорт" },
       { label: "Трансфер в Берлин", href: "/трансфер-берлин" },
       { label: "Трансфер в Прагу", href: "/трансфер-прага" },
@@ -493,7 +494,7 @@ const en: Translations = {
     toastTitle: "Request sent!",
     toastDesc: "Our manager will contact you shortly.",
     popularDestsLabel: "Popular destinations",
-    popularDests: ["Minsk, Belarus", "Minsk Airport (MSQ)", "Vilnius, Lithuania", "Warsaw, Poland", "Riga, Latvia", "Brest, Belarus", "Grodno, Belarus", "Vitebsk, Belarus"],
+    popularDests: ["Minsk, Belarus", "Minsk Airport (MSQ)", "Vilnius, Lithuania", "Warsaw, Poland", "Riga, Latvia", "Tallinn, Estonia", "Tartu, Estonia", "Narva, Estonia", "Pärnu, Estonia", "Kohtla-Järve, Estonia", "Brest, Belarus", "Grodno, Belarus", "Vitebsk, Belarus"],
   },
   services: {
     label: "Our Services",
@@ -628,6 +629,7 @@ const en: Translations = {
       { label: "Minsk — Warsaw (WAW)", href: "/minsk-warsaw-airport" },
       { label: "Minsk — Warsaw (Modlin)", href: "/minsk-warsaw-modlin-airport" },
       { label: "Minsk — Kaunas (KUN)", href: "/minsk-kaunas-airport" },
+      { label: "Minsk — Tallinn", href: "/minsk-tallinn-transfer" },
       { label: "Minsk — Riga (RIX)", href: "/minsk-riga-airport" },
       { label: "Berlin transfer", href: "/berlin-transfer" },
       { label: "Prague transfer", href: "/prague-transfer" },

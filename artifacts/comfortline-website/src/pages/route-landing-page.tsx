@@ -81,6 +81,8 @@ export interface RoutePageData {
   seo: RouteSeo;
   /** Display helpful official border and customs sources in the body, without a banner. */
   showOfficialSources?: boolean;
+  heroImage?: { src: string; altRu: string; altEn: string };
+  showReverseBooking?: boolean;
   relatedRoutes?: { ru: string; en: string; pathRu: string; pathEn: string }[];
 }
 
@@ -100,6 +102,11 @@ const BORDER_SOURCES = [
 // Curated, relevant internal links help visitors explore genuinely related routes.
 // Keep paired RU/EN URLs (rather than linking every page to every other page).
 const RELATED_ROUTES: Record<string, { ru: string; en: string; pathRu: string; pathEn: string }[]> = {
+  "/трансфер-минск-таллин": [{ ru: "Минск — Тарту", en: "Minsk — Tartu", pathRu: "/трансфер-минск-тарту", pathEn: "/minsk-tartu-transfer" }, { ru: "Минск — Нарва", en: "Minsk — Narva", pathRu: "/трансфер-минск-нарва", pathEn: "/minsk-narva-transfer" }, { ru: "Минск — Пярну", en: "Minsk — Pärnu", pathRu: "/трансфер-минск-пярну", pathEn: "/minsk-parnu-transfer" }, { ru: "Минск — Кохтла-Ярве", en: "Minsk — Kohtla-Järve", pathRu: "/трансфер-минск-кохтла-ярве", pathEn: "/minsk-kohtla-jarve-transfer" }],
+  "/трансфер-минск-тарту": [{ ru: "Минск — Таллин", en: "Minsk — Tallinn", pathRu: "/трансфер-минск-таллин", pathEn: "/minsk-tallinn-transfer" }, { ru: "Минск — Нарва", en: "Minsk — Narva", pathRu: "/трансфер-минск-нарва", pathEn: "/minsk-narva-transfer" }, { ru: "Минск — Пярну", en: "Minsk — Pärnu", pathRu: "/трансфер-минск-пярну", pathEn: "/minsk-parnu-transfer" }, { ru: "Минск — Кохтла-Ярве", en: "Minsk — Kohtla-Järve", pathRu: "/трансфер-минск-кохтла-ярве", pathEn: "/minsk-kohtla-jarve-transfer" }],
+  "/трансфер-минск-нарва": [{ ru: "Минск — Таллин", en: "Minsk — Tallinn", pathRu: "/трансфер-минск-таллин", pathEn: "/minsk-tallinn-transfer" }, { ru: "Минск — Тарту", en: "Minsk — Tartu", pathRu: "/трансфер-минск-тарту", pathEn: "/minsk-tartu-transfer" }, { ru: "Минск — Пярну", en: "Minsk — Pärnu", pathRu: "/трансфер-минск-пярну", pathEn: "/minsk-parnu-transfer" }, { ru: "Минск — Кохтла-Ярве", en: "Minsk — Kohtla-Järve", pathRu: "/трансфер-минск-кохтла-ярве", pathEn: "/minsk-kohtla-jarve-transfer" }],
+  "/трансфер-минск-пярну": [{ ru: "Минск — Таллин", en: "Minsk — Tallinn", pathRu: "/трансфер-минск-таллин", pathEn: "/minsk-tallinn-transfer" }, { ru: "Минск — Тарту", en: "Minsk — Tartu", pathRu: "/трансфер-минск-тарту", pathEn: "/minsk-tartu-transfer" }, { ru: "Минск — Нарва", en: "Minsk — Narva", pathRu: "/трансфер-минск-нарва", pathEn: "/minsk-narva-transfer" }, { ru: "Минск — Кохтла-Ярве", en: "Minsk — Kohtla-Järve", pathRu: "/трансфер-минск-кохтла-ярве", pathEn: "/minsk-kohtla-jarve-transfer" }],
+  "/трансфер-минск-кохтла-ярве": [{ ru: "Минск — Таллин", en: "Minsk — Tallinn", pathRu: "/трансфер-минск-таллин", pathEn: "/minsk-tallinn-transfer" }, { ru: "Минск — Тарту", en: "Minsk — Tartu", pathRu: "/трансфер-минск-тарту", pathEn: "/minsk-tartu-transfer" }, { ru: "Минск — Нарва", en: "Minsk — Narva", pathRu: "/трансфер-минск-нарва", pathEn: "/minsk-narva-transfer" }, { ru: "Минск — Пярну", en: "Minsk — Pärnu", pathRu: "/трансфер-минск-пярну", pathEn: "/minsk-parnu-transfer" }],
   "/лыжный-трансфер": [
     { ru: "Минск — Краков (Польша)", en: "Minsk — Kraków (Poland)", pathRu: "/трансфер-минск-краков", pathEn: "/minsk-krakow-transfer" },
     { ru: "Минск — Катовице", en: "Minsk — Katowice", pathRu: "/трансфер-минск-катовице", pathEn: "/minsk-katowice-transfer" },
@@ -228,6 +235,12 @@ export function RouteLandingPage({ data }: Props) {
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4 leading-tight text-balance">{c.title}</h1>
           <p className="text-muted-foreground text-base md:text-lg max-w-2xl mb-10">{c.subtitle}</p>
           <CityAirportLinks lang={lang} pathEn={data.seo.pathEn} />
+          {data.heroImage && (
+            <figure className="mb-8 overflow-hidden rounded-2xl border border-border">
+              <img src={data.heroImage.src} alt={isRu ? data.heroImage.altRu : data.heroImage.altEn} width={1200} height={675} loading="eager" fetchPriority="high" className="w-full h-auto object-cover" />
+              <figcaption className="px-3 py-2 text-xs text-muted-foreground">{isRu ? "Художественная иллюстрация маршрута" : "Artistic illustration of the route"}</figcaption>
+            </figure>
+          )}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
             {c.stats.map((s) => (
               <div key={s.label} className="bg-card border border-border rounded-xl p-4 overflow-hidden">
@@ -247,6 +260,11 @@ export function RouteLandingPage({ data }: Props) {
               {isRu ? "Забронировать трансфер" : "Book transfer"}
               <ArrowRight className="h-4 w-4" />
             </button>
+            {data.showReverseBooking && (
+              <button onClick={() => window.dispatchEvent(new CustomEvent("open-booking-modal", { detail: { prefilledFrom: c.prefilledTo, prefilledTo: c.prefilledFrom } }))} className="mt-3 sm:mt-0 sm:ml-3 inline-flex w-full sm:w-auto min-h-11 items-center justify-center gap-2 px-6 py-3.5 rounded-xl border border-primary text-primary font-bold text-sm hover:bg-primary/10 transition-colors">
+                {isRu ? "Обратный трансфер" : "Book reverse transfer"}
+              </button>
+            )}
           </div>
         </div>
       </div>
