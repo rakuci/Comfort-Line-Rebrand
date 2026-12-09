@@ -32,6 +32,11 @@ const serviceRoutes: Record<"ru" | "en", RouteItem[][]> = {
     ],
     [
       { from: "Минск", to: "Литва 🇱🇹",    code: "VNO · KUN", meta: "Вильнюс, Каунас, Клайпеда",  href: "/трансфер-в-литву" },
+      { from: "Минск", to: "Таллин 🇪🇪", code: "TLL", meta: "Эстония · до адреса", href: "/трансфер-минск-таллин" },
+      { from: "Минск", to: "Тарту 🇪🇪", code: "CITY", meta: "Эстония · до адреса", href: "/трансфер-минск-тарту" },
+      { from: "Минск", to: "Нарва 🇪🇪", code: "CITY", meta: "Эстония · до адреса", href: "/трансфер-минск-нарва" },
+      { from: "Минск", to: "Пярну 🇪🇪", code: "CITY", meta: "Эстония · до адреса", href: "/трансфер-минск-пярну" },
+      { from: "Минск", to: "Кохтла-Ярве 🇪🇪", code: "CITY", meta: "Эстония · до адреса", href: "/трансфер-минск-кохтла-ярве" },
       { from: "Минск", to: "Латвия 🇱🇻",   code: "RIX",       meta: "Рига, Юрмала",               href: "/трансфер-в-латвию" },
       {
         from: "Минск",
@@ -64,6 +69,11 @@ const serviceRoutes: Record<"ru" | "en", RouteItem[][]> = {
     ],
     [
       { from: "Minsk", to: "Lithuania 🇱🇹",  code: "VNO · KUN", meta: "Vilnius, Kaunas, Klaipėda",     href: "/lithuania-transfer" },
+      { from: "Minsk", to: "Tallinn 🇪🇪", code: "TLL", meta: "Estonia · door to door", href: "/minsk-tallinn-transfer" },
+      { from: "Minsk", to: "Tartu 🇪🇪", code: "CITY", meta: "Estonia · door to door", href: "/minsk-tartu-transfer" },
+      { from: "Minsk", to: "Narva 🇪🇪", code: "CITY", meta: "Estonia · door to door", href: "/minsk-narva-transfer" },
+      { from: "Minsk", to: "Pärnu 🇪🇪", code: "CITY", meta: "Estonia · door to door", href: "/minsk-parnu-transfer" },
+      { from: "Minsk", to: "Kohtla-Järve 🇪🇪", code: "CITY", meta: "Estonia · door to door", href: "/minsk-kohtla-jarve-transfer" },
       { from: "Minsk", to: "Latvia 🇱🇻",    code: "RIX",       meta: "Riga, Jūrmala",                href: "/latvia-transfer" },
       {
         from: "Minsk",
@@ -89,13 +99,13 @@ const cardDescs = {
     "Вильнюс, Варшава и другие аэропорты — подача точно ко времени вылета.",
     "Деловые поездки, межгород по Беларуси, санатории и здравницы — Нарочь, Браслав, Беловежская Пуща.",
     "До 8 пассажиров. Семьи и тур-группы, премиум-сервис для бизнеса, лыжные поездки на курорты.",
-    "Литва, Латвия, Польша, Германия, Франция — выберите страну и направление.",
+    "Литва, Латвия, Эстония, Польша, Германия, Франция — выберите страну и направление.",
   ],
   en: [
     "Vilnius, Warsaw and beyond — punctual door-to-door airport service.",
     "Business trips across Belarus, plus health resort transfers — Naroch, Braslav, Belovezhskaya Pushcha.",
     "Up to 8 passengers. Families and tour groups, premium business service, ski-resort runs.",
-    "Lithuania, Latvia, Poland, Germany, France — pick a country then choose your city.",
+    "Lithuania, Latvia, Estonia, Poland, Germany, France — pick a country then choose your city.",
   ],
 };
 

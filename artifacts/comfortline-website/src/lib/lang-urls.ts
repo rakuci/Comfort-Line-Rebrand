@@ -3,6 +3,11 @@ import { ARTICLES } from "@/data/blog-articles";
 type Lang = "ru" | "en";
 
 const RU_TO_EN: Record<string, string> = {
+  "/трансфер-минск-таллин": "/minsk-tallinn-transfer",
+  "/трансфер-минск-тарту": "/minsk-tartu-transfer",
+  "/трансфер-минск-нарва": "/minsk-narva-transfer",
+  "/трансфер-минск-пярну": "/minsk-parnu-transfer",
+  "/трансфер-минск-кохтла-ярве": "/minsk-kohtla-jarve-transfer",
   "/трансфер-минск-вильнюс-аэропорт":   "/minsk-vilnius-airport",
   "/трансфер-минск-варшава-шопен":       "/minsk-warsaw-airport",
   "/трансфер-минск-варшава-модлин":      "/minsk-warsaw-modlin-airport",
