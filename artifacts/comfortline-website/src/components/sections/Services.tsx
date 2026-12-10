@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowRight, ArrowRightLeft, MoveUpRight } from "lucide-react";
+import { ArrowRight, ArrowRightLeft } from "lucide-react";
 import { useLang } from "@/context/language-context";
 import { getAlternateLangHref } from "@/lib/lang-urls";
 import { BookingModal } from "./BookingModal";
@@ -25,7 +25,6 @@ export function Services() {
               <img src={'/img/journeys/journey-'+index+'.webp'} alt="" width="768" height="512" loading="lazy" className="absolute inset-0 -z-20 h-full w-full object-cover" />
               <span aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-black/95 via-black/35 to-transparent" />
               <div className="flex-1"><h3 className="text-xl sm:text-2xl font-semibold">{title[i]}</h3><p className="mt-1 max-w-md text-sm">{description[i]}</p></div>
-              <MoveUpRight aria-hidden="true" className="ml-2 size-6 shrink-0"/>
             </a>
           ))}
         </div>
@@ -35,7 +34,7 @@ export function Services() {
             <a key={path} href={href(path)} className="group flex flex-col items-center gap-3 rounded-2xl border border-border bg-card px-2 py-5 text-center hover:border-primary">
               <img loading="lazy" alt="" width="84" height="84" className="rounded-full" src={'/img/journeys/landmark-'+index+'.webp'}/>
               <span className="flex items-center justify-center gap-2 font-semibold text-sm sm:text-base"><span>{ru ? "Минск" : "Minsk"}</span><ArrowRightLeft aria-label={ru ? "в обе стороны" : "both ways"} size={16} className="text-primary"/>{ru ? rus : en}</span>
-              <span className="flex items-center gap-1 text-xs text-primary">{ru ? "Маршрут и цены" : "Route and fares"}<MoveUpRight aria-hidden="true" size={13}/></span>
+              <span className="flex items-center gap-1 text-xs text-primary">{ru ? "Маршрут и цены" : "Route and fares"}</span>
             </a>
           ))}
         </div>

@@ -134,7 +134,7 @@ function renderBlock(block: Block, idx: number) {
           rel="noopener noreferrer"
           className="flex items-start gap-4 rounded-2xl border border-primary/30 bg-primary/5 px-5 py-4 my-5 hover:border-primary/60 hover:bg-primary/10 transition-all group"
         >
-          <span className="text-primary text-lg mt-0.5 shrink-0">↗</span>
+
           <span>
             <span className="block font-semibold text-foreground group-hover:text-primary transition-colors text-sm">
               {block.label}

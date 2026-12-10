@@ -80,7 +80,7 @@ export function BorderOfficialSources({ isRu }: { isRu: boolean }) {
             rel="noopener noreferrer"
             className="flex items-start gap-3 rounded-xl border border-border bg-card px-4 py-3 hover:border-primary/40 hover:bg-primary/5 transition-all group"
           >
-            <span className="text-primary text-base mt-0.5 shrink-0">↗</span>
+
             <span>
               <span className="block text-sm font-semibold text-foreground group-hover:text-primary transition-colors">{isRu ? s.ru : s.en}</span>
               <span className="block text-xs text-muted-foreground mt-0.5">{isRu ? s.ruDesc : s.enDesc}</span>
