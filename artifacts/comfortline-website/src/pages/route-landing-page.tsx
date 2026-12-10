@@ -236,10 +236,7 @@ export function RouteLandingPage({ data }: Props) {
           <p className="text-muted-foreground text-base md:text-lg max-w-2xl mb-10">{c.subtitle}</p>
           <CityAirportLinks lang={lang} pathEn={data.seo.pathEn} />
           {data.heroImage && (
-            <figure className="mb-8 overflow-hidden rounded-2xl border border-border">
-              <img src={data.heroImage.src} alt={isRu ? data.heroImage.altRu : data.heroImage.altEn} width={1200} height={675} loading="eager" fetchPriority="high" className="w-full h-auto object-cover" />
-              <figcaption className="px-3 py-2 text-xs text-muted-foreground">{isRu ? "Художественная иллюстрация маршрута" : "Artistic illustration of the route"}</figcaption>
-            </figure>
+            <img src={data.heroImage.src} alt={isRu ? data.heroImage.altRu : data.heroImage.altEn} width={1199} height={675} loading="eager" fetchPriority="high" className="mb-8 w-full h-auto rounded-2xl border border-border" />
           )}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
             {c.stats.map((s) => (

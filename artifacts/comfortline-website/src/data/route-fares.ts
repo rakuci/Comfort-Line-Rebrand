@@ -1,6 +1,10 @@
 // One-way EUR reference fares per vehicle.
 // Class order matches the labels below. Airport pages reuse the matching city fares.
 export const routeFares: Record<string, { outbound: number[]; inbound: number[] } | undefined> = {
+  "/minsk-tallinn-transfer": {
+    outbound: [549, 699, 849, 1149, 699, 899],
+    inbound: [549, 699, 849, 1149, 699, 899],
+  },
   "/minsk-vilnius-transfer": {
     outbound: [249, 299, 399, 549, 399, 499],
     inbound: [249, 299, 399, 549, 399, 499],

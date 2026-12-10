@@ -11,7 +11,7 @@ const data: RoutePageData = {
   stats: [
     {
       label: "Стоимость за автомобиль",
-      value: "От 1 820 BYN (≈ 549 EUR)"
+      value: "От 549 € за автомобиль"
     },
     {
       label: "Время в пути",
@@ -50,7 +50,7 @@ const data: RoutePageData = {
   infoRows: [
     {
       label: "Стоимость",
-      value: "От 1 820 BYN (≈ 549 EUR)"
+      value: "От 549 € за автомобиль"
     },
     {
       label: "Валюта и условия",
@@ -85,7 +85,7 @@ const data: RoutePageData = {
   faq: [
     {
       q: "Сколько стоит такси Минск — Таллин?",
-      a: "От 1 820 BYN (≈ 549 EUR). Оплата только в белорусских рублях (BYN). EUR — справочный эквивалент. Окончательная стоимость зависит от даты, адресов, класса автомобиля, багажа и условий поездки; подтверждается до выезда по запросу."
+      a: "От 549 € за автомобиль. Оплата только в белорусских рублях (BYN). EUR — справочный эквивалент. Окончательная стоимость зависит от даты, адресов, класса автомобиля, багажа и условий поездки; подтверждается до выезда по запросу."
     },
     {
       q: "Можно заказать Таллин — Минск?",
@@ -114,7 +114,7 @@ const data: RoutePageData = {
   stats: [
     {
       label: "Fare per vehicle",
-      value: "From 1,820 BYN (≈ EUR 549)"
+      value: "From €549 per vehicle"
     },
     {
       label: "Journey time",
@@ -153,7 +153,7 @@ const data: RoutePageData = {
   infoRows: [
     {
       label: "Starting fare",
-      value: "From 1,820 BYN (≈ EUR 549)"
+      value: "From €549 per vehicle"
     },
     {
       label: "Currency and conditions",
@@ -188,7 +188,7 @@ const data: RoutePageData = {
   faq: [
     {
       q: "How much is a taxi from Minsk to Tallinn?",
-      a: "From 1,820 BYN (≈ EUR 549). Payment is exclusively in Belarusian rubles (BYN). EUR is indicative only. The final fare depends on travel date, addresses, vehicle class, luggage and trip conditions and is confirmed before departure upon request."
+      a: "From €549 per vehicle. Payment is exclusively in Belarusian rubles (BYN). EUR is indicative only. The final fare depends on travel date, addresses, vehicle class, luggage and trip conditions and is confirmed before departure upon request."
     },
     {
       q: "Can I book a Tallinn to Minsk transfer?",
