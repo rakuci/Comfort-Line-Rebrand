@@ -515,7 +515,7 @@ const en: Translations = {
     trunk: "Luggage",
     wifi: "Wi-Fi",
     airportLabel: "Airport transfer",
-    from: "starting from",
+    from: "starting at",
     perHour: "hr",
   },
   pricing: {

@@ -343,7 +343,7 @@ const data: RoutePageData = {
       "Трансфер Вильнюс — Минск и Минск — Вильнюс от двери до двери. Поездка между городами от €249 за автомобиль. Итоговую стоимость подтверждает водитель.",
 
     descEn:
-      "Private Vilnius to Minsk and Minsk to Vilnius transfer. City-to-city fares from €249 per vehicle. Your driver confirms the final fare.",
+      "Private Vilnius to Minsk and Minsk to Vilnius transfer. City-to-city fares start at €249 per vehicle. Your driver confirms the final fare.",
 
     pathRu: "/трансфер-минск-вильнюс",
     pathEn: "/minsk-vilnius-transfer",

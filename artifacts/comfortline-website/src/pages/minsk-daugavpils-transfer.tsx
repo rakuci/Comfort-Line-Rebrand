@@ -132,7 +132,7 @@ const data: RoutePageData = {
     titleRu: "Трансфер Минск — Даугавпилс | Латвия | ComfortLine",
     titleEn: "Minsk to Daugavpils Transfer | Latvia | ComfortLine",
     descRu: "Индивидуальный трансфер Минск — Даугавпилс. Поездка между городами от €249 за автомобиль. Итоговую стоимость подтверждает водитель.",
-    descEn: "Private Minsk–Daugavpils transfer. City-to-city fares from €249 per vehicle. Your driver confirms the final fare.",
+    descEn: "Private Minsk–Daugavpils transfer. City-to-city fares start at €249 per vehicle. Your driver confirms the final fare.",
     pathRu: "/трансфер-минск-даугавпилс",
     pathEn: "/minsk-daugavpils-transfer",
     breadcrumbRu: "Трансфер Минск–Даугавпилс",

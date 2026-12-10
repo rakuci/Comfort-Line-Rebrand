@@ -117,7 +117,7 @@ const data: RoutePageData = {
     titleRu: "Трансфер Минск — Берлин | Прямая поездка в Германию",
     titleEn: "Minsk to Berlin Transfer | Direct Ride to Germany",
     descRu: "Трансфер из Минска в Берлин — столицу Германии. Поездка между городами от €899 за автомобиль. Итоговую стоимость подтверждает водитель.",
-    descEn: "Transfer from Minsk to Berlin, Germany. City-to-city fares from €899 per vehicle. Your driver confirms the final fare.",
+    descEn: "Transfer from Minsk to Berlin, Germany. City-to-city fares start at €899 per vehicle. Your driver confirms the final fare.",
     pathRu: "/трансфер-берлин",
     pathEn: "/berlin-transfer",
     breadcrumbRu: "Трансфер в Берлин",

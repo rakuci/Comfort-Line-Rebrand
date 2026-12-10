@@ -2301,7 +2301,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "table",
-        headers: ["Operator", "Type", "Journey time", "From", "Luggage"],
+        headers: ["Operator", "Type", "Journey time", "Fare", "Luggage"],
         rows: [
           ["Ecolines", "Scheduled bus", "8–10 h", "€25–40", "1 suitcase included"],
           ["Lux Express", "Scheduled bus", "8–10 h", "€25–45", "1 suitcase included"],
@@ -2352,7 +2352,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "table",
-        headers: ["Option", "Journey time", "From", "To VNO airport"],
+        headers: ["Option", "Journey time", "Fare", "To VNO airport"],
         rows: [
           ["Ecolines (Minsk → Vilnius)", "3–4 h", "€10–20", "City bus station; taxi to VNO 15 min / €10–12"],
           ["Lux Express (Minsk → Vilnius)", "3–4 h", "€12–22", "Bus station, taxi or bus No.1 to VNO"],
@@ -2926,7 +2926,7 @@ export const ARTICLES: Article[] = [
         rows: [
           ["Do I need Belarusian currency?", "Belarusian ruble (BYN). Cards are accepted at most shops and restaurants, but cash is useful."],
           ["Do cards work in Belarus?", "Cards issued in EU countries may not be accepted since 2022 — check with your bank. Mir and UnionPay work."],
-          ["Mobile data?", "EU roaming does not apply in Belarus. We recommend buying a local SIM (A1, MTS, life:)) on arrival — from BYN 5."],
+          ["Mobile data?", "EU roaming does not apply in Belarus. We recommend buying a local SIM (A1, MTS, life:)) on arrival. Prices start at 5 BYN."],
           ["Safety?", "Belarus is traditionally considered one of the safest countries in the region in terms of street crime."],
           ["Language barrier?", "In Minsk the younger generation speaks reasonable English, especially in tourism. In rural areas it is harder. ComfortLine drivers communicate in English."],
         ],

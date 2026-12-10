@@ -114,7 +114,7 @@ const data: RoutePageData = {
   stats: [
     {
       label: "Fare per vehicle",
-      value: "From €549 per vehicle"
+      value: "Starting at €549 per vehicle"
     },
     {
       label: "Journey time",
@@ -153,7 +153,7 @@ const data: RoutePageData = {
   infoRows: [
     {
       label: "Starting fare",
-      value: "From €549 per vehicle"
+      value: "Starting at €549 per vehicle"
     },
     {
       label: "Currency and conditions",
@@ -188,7 +188,7 @@ const data: RoutePageData = {
   faq: [
     {
       q: "How much is a taxi from Minsk to Tallinn?",
-      a: "From €549 per vehicle. Payment is exclusively in Belarusian rubles (BYN). EUR is indicative only. The final fare depends on travel date, addresses, vehicle class, luggage and trip conditions and is confirmed before departure upon request."
+      a: "Fares start at €549 per vehicle. Payment is exclusively in Belarusian rubles (BYN). EUR is indicative only. The final fare depends on travel date, addresses, vehicle class, luggage and trip conditions and is confirmed before departure upon request."
     },
     {
       q: "Can I book a Tallinn to Minsk transfer?",

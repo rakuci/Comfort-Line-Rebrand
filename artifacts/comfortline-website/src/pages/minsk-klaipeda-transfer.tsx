@@ -132,7 +132,7 @@ const data: RoutePageData = {
     titleRu: "Трансфер Минск — Клайпеда | Паром в Германию и Швецию",
     titleEn: "Minsk to Klaipėda Transfer | Ferry to Germany & Sweden",
     descRu: "Прямой трансфер из Минска в Клайпеду. Поездка между городами от €349 за автомобиль. Итоговую стоимость подтверждает водитель.",
-    descEn: "Direct transfer from Minsk to Klaipėda. City-to-city fares from €349 per vehicle. Your driver confirms the final fare.",
+    descEn: "Direct transfer from Minsk to Klaipėda. City-to-city fares start at €349 per vehicle. Your driver confirms the final fare.",
     pathRu: "/трансфер-минск-клайпеда",
     pathEn: "/minsk-klaipeda-transfer",
     breadcrumbRu: "Трансфер Минск–Клайпеда",

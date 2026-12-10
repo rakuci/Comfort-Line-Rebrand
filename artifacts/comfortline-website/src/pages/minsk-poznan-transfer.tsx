@@ -132,7 +132,7 @@ const data: RoutePageData = {
     titleRu: "Трансфер Минск — Познань | Старейший город Польши",
     titleEn: "Minsk to Poznań Transfer | Poland's Ancient Capital",
     descRu: "Прямой трансфер из Минска в Познань. Поездка между городами от €649 за автомобиль. Итоговую стоимость подтверждает водитель.",
-    descEn: "Direct transfer from Minsk to Poznań. City-to-city fares from €649 per vehicle. Your driver confirms the final fare.",
+    descEn: "Direct transfer from Minsk to Poznań. City-to-city fares start at €649 per vehicle. Your driver confirms the final fare.",
     pathRu: "/трансфер-минск-познань",
     pathEn: "/minsk-poznan-transfer",
     breadcrumbRu: "Трансфер Минск–Познань",
