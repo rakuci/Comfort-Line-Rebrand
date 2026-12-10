@@ -1,3 +1,5 @@
+import journeyGuides from "@/data/journey-guides.json";
+const JourneyGuide = lazy(() => import("@/components/JourneyGuide"));
 import { HolidayRide } from "./components/HolidayRide";
 import { lazy, Suspense } from "react";
 import { Switch, Route, Router as WouterRouter } from "wouter";
@@ -205,7 +207,10 @@ function Router() {
         <Route path="/трансфер-минск-друскининкай" component={MinskDruskininkaiTransferPage} />
 
         <Route path="/трансферы-по-городам-беларуси" component={BelarusCityRoutesIndexPage} />
-        <Route path="/belarus-city-transfers" component={BelarusCityRoutesIndexPage} />
+        {journeyGuides.flatMap((guide, index) => [guide.pathEn, guide.pathRu].map(path => (
+        <Route key={path} path={path}><JourneyGuide key={path} index={index} /></Route>
+      )))}
+      <Route path="/belarus-city-transfers" component={BelarusCityRoutesIndexPage} />
         {cityRoutePages.flatMap((route) => [
           <Route key={route.pathRu} path={route.pathRu} component={BelarusCityRoutePage} />,
           <Route key={route.pathEn} path={route.pathEn} component={BelarusCityRoutePage} />,

@@ -1,0 +1,398 @@
+[
+  {
+    "ogSlug": "airport-transfer-guide",
+    "pageType": "other",
+    "pathRu": "/путеводитель-аэропорты",
+    "pathEn": "/airport-transfer-guide",
+    "titleRu": "Трансферы в аэропорты из Минска: 10 направлений | ComfortLine",
+    "titleEn": "Airport transfers from Minsk: 10 gateways | ComfortLine",
+    "descRu": "Сравните коды аэропортов, конечные адреса и места встречи. Для международного вылета отдельно заложите время на границу и регистрацию.",
+    "descEn": "Compare airport codes, city connections and pickup details before choosing a transfer. For a cross-border departure, plan the border crossing separately from airline check-in.",
+    "h1En": "Airport transfers from Minsk: 10 gateways",
+    "h1Ru": "Трансферы в аэропорты из Минска: 10 направлений",
+    "introRu": "Сравните коды аэропортов, конечные адреса и места встречи. Для международного вылета отдельно заложите время на границу и регистрацию.",
+    "introEn": "Compare airport codes, city connections and pickup details before choosing a transfer. For a cross-border departure, plan the border crossing separately from airline check-in.",
+    "extraEn": [
+      "Lublin Airport · LUZ",
+      "Łódź Airport · LCJ"
+    ],
+    "extraRu": [
+      "Люблин · LUZ",
+      "Лодзь · LCJ"
+    ],
+    "reddit": "https://www.reddit.com/comments/pqkb4y",
+    "tripadvisor": "https://www.tripadvisor.com/ShowTopic-g274856-i1119-k11656956-Public_transport_from_Chopin_Airport-Warsaw_Mazovia_Province_Central_Poland.html",
+    "destinations": [
+      {
+        "en": "Vilnius · VNO",
+        "ru": "Вильнюс · VNO",
+        "wiki": "Vilnius_Airport",
+        "noteEn": "The historic arrivals façade makes a useful landmark, but share the exit and flight number so the driver can find you after baggage reclaim.",
+        "noteRu": "Исторический фасад прилёта легко узнать. После выдачи багажа сообщите номер выхода и рейса, чтобы водитель встретил вас у нужной двери."
+      },
+      {
+        "en": "Warsaw Chopin · WAW",
+        "ru": "Варшава Шопен · WAW",
+        "wiki": "Warsaw_Chopin_Airport",
+        "noteEn": "Choose Chopin for a Warsaw city pickup only if WAW appears on the ticket. Send the hotel entrance as well as the flight details for the return leg.",
+        "noteRu": "Проверьте код WAW в билете: у Варшавы два разных аэропорта. Для обратной поездки укажите вход в гостиницу и номер рейса."
+      },
+      {
+        "en": "Warsaw Modlin · WMI",
+        "ru": "Варшава Модлин · WMI",
+        "wiki": "Warsaw_Modlin_Airport",
+        "noteEn": "Modlin is near Nowy Dwór Mazowiecki. A connection to Chopin involves a road journey between airports; give the driver both flight numbers.",
+        "noteRu": "Модлин находится около Новы-Двур-Мазовецки. Для пересадки в Шопене понадобится переезд между аэропортами: укажите оба рейса."
+      },
+      {
+        "en": "Riga · RIX",
+        "ru": "Рига · RIX",
+        "wiki": "Riga_International_Airport",
+        "noteEn": "A city hotel and a seaside stay in Jūrmala lead to different onward journeys. Specify the final address when comparing transfer quotes.",
+        "noteRu": "Поездка в центр Риги и трансфер в Юрмалу — разные маршруты. Укажите конечный адрес, чтобы сравнивать предложения на одну поездку."
+      },
+      {
+        "en": "Tallinn · TLL",
+        "ru": "Таллин · TLL",
+        "wiki": "Tallinn_Airport",
+        "noteEn": "The airport sits beside Lake Ülemiste. If you are continuing by ferry, send the ship and terminal in addition to the landing time.",
+        "noteRu": "Аэропорт расположен у озера Юлемисте. Для пересадки на паром укажите название судна и терминал вместе со временем прилёта."
+      },
+      {
+        "en": "Kaunas · KUN",
+        "ru": "Каунас · KUN",
+        "wiki": "Kaunas_Airport",
+        "noteEn": "Karmėlava is the airport location. Confirm whether passengers are meeting at the terminal or at a hotel in central Kaunas.",
+        "noteRu": "Аэропорт находится в Кармелаве. Уточните, где забирать пассажиров: у терминала или у гостиницы в центре Каунаса."
+      },
+      {
+        "en": "Minsk National · MSQ",
+        "ru": "Минск Национальный · MSQ",
+        "wiki": "Minsk_National_Airport",
+        "noteEn": "For a resort transfer, provide the sanatorium building and reception hours. A city address alone will not identify a rural property.",
+        "noteRu": "Для поездки в санаторий сообщите название корпуса и часы работы регистратуры. Одного названия района для загородного адреса мало."
+      },
+      {
+        "en": "Palanga · PLQ",
+        "ru": "Паланга · PLQ",
+        "wiki": "Palanga_International_Airport",
+        "noteEn": "This coastal gateway serves more than Palanga itself. Identify the resort, Klaipėda hotel or ferry connection in the enquiry.",
+        "noteRu": "Из аэропорта едут и на курорт, и в Клайпеду. Укажите отель или конкретную паромную переправу, если продолжаете путь к морю."
+      },
+      {
+        "en": "Kraków · KRK",
+        "ru": "Краков · KRK",
+        "wiki": "Kraków_John_Paul_II_International_Airport",
+        "noteEn": "Use Balice as the airport pickup. For an onward trip to Zakopane, list skis and boot bags before choosing a vehicle.",
+        "noteRu": "Для встречи укажите Балице. Если едете в Закопане, перечислите лыжи и сумки с ботинками до выбора автомобиля."
+      },
+      {
+        "en": "Gdańsk · GDN",
+        "ru": "Гданьск · GDN",
+        "wiki": "Gdańsk_Lech_Wałęsa_Airport",
+        "noteEn": "Gdańsk, Sopot and Gdynia share this gateway. Match the drop-off to the actual town, especially for a pier or port-side hotel.",
+        "noteRu": "Аэропорт обслуживает Гданьск, Сопот и Гдыню. Для встречи у пирса или портового отеля особенно важно указать город и адрес."
+      }
+    ]
+  },
+  {
+    "ogSlug": "belarus-resort-guide",
+    "pageType": "other",
+    "pathRu": "/путеводитель-курорты-беларуси",
+    "pathEn": "/belarus-resort-guide",
+    "titleRu": "По Беларуси на машине: озёра, замки и санатории | ComfortLine",
+    "titleEn": "Belarus by private car: lakes, castles and resorts | ComfortLine",
+    "descRu": "Выберите отдых на озере или поездку с несколькими остановками. Мир и Несвиж удобно объединить, если выделить отдельное время на дворец и парк.",
+    "descEn": "Choose between a quiet stay by the water and a day with several stops. Mir and Nesvizh pair well, but a palace interior and a full park walk each deserve their own time.",
+    "h1En": "Belarus by private car: lakes, castles and resorts",
+    "h1Ru": "По Беларуси на машине: озёра, замки и санатории",
+    "introRu": "Выберите отдых на озере или поездку с несколькими остановками. Мир и Несвиж удобно объединить, если выделить отдельное время на дворец и парк.",
+    "introEn": "Choose between a quiet stay by the water and a day with several stops. Mir and Nesvizh pair well, but a palace interior and a full park walk each deserve their own time.",
+    "extraEn": [
+      "Sula History Park",
+      "Dudutki",
+      "Lida"
+    ],
+    "extraRu": [
+      "Парк истории Сула",
+      "Дудутки",
+      "Лида"
+    ],
+    "reddit": "https://www.reddit.com/comments/1vf1bkz",
+    "tripadvisor": "https://www.tripadvisor.com/Attractions-g294447-Activities-c47-Belarus.html",
+    "destinations": [
+      {
+        "en": "Lake Naroch",
+        "ru": "Озеро Нарочь",
+        "wiki": "Lake_Narach",
+        "noteEn": "Choose Naroch for a lakeside stay. Ask reception which building handles check-in before setting the drop-off on the shore road.",
+        "noteRu": "Нарочь подойдёт для отдыха у воды. До выезда уточните в санатории, в каком корпусе оформляют заезд: у берега несколько подъездов."
+      },
+      {
+        "en": "Braslav Lakes",
+        "ru": "Браславские озёра",
+        "wiki": "Braslaw_Lakes",
+        "noteEn": "A lake district suits a slow itinerary. Pick a single viewpoint and your guesthouse for arrival day, then plan a second lake with daylight to spare.",
+        "noteRu": "Для первого дня выберите одну смотровую точку и усадьбу. Другие озёра удобнее оставить на следующий день, чтобы не искать съезд в сумерках."
+      },
+      {
+        "en": "Mir Castle",
+        "ru": "Мирский замок",
+        "wiki": "Mir_Castle_Complex",
+        "noteEn": "The red-brick towers reward a walk around the pond as well as a museum visit. Agree on a return pickup after both parts.",
+        "noteRu": "Обойдите пруд, чтобы увидеть башни целиком, а затем осмотрите экспозицию. Время обратной подачи лучше назначить с учётом обеих прогулок."
+      },
+      {
+        "en": "Nesvizh Palace",
+        "ru": "Несвижский дворец",
+        "wiki": "Nesvizh_Castle",
+        "noteEn": "Allow separate time for the palace rooms and landscaped grounds. On a combined Mir day, decide which interior matters most before booking entrances.",
+        "noteRu": "На дворцовые залы и парк отведите отдельное время. Если в тот же день едете в Мир, заранее решите, какой интерьер хотите осмотреть подробно."
+      },
+      {
+        "en": "Grodno",
+        "ru": "Гродно",
+        "wiki": "Grodno",
+        "noteEn": "Start near the castles above the Neman, then continue on foot into the centre. Agree a second meeting point so you need not retrace the walk.",
+        "noteRu": "Начните у замков над Неманом, затем пройдите пешком в центр. Назначьте встречу с водителем в конце прогулки, чтобы не возвращаться тем же путём."
+      },
+      {
+        "en": "Brest",
+        "ru": "Брест",
+        "wiki": "Brest_Fortress",
+        "noteEn": "The fortress memorial and pedestrian Sovetskaya Street make two separate stops. Give the memorial its own time slot before a city-centre meal.",
+        "noteRu": "Мемориал крепости и пешеходная Советская — две отдельные остановки. Запланируйте время в крепости до обеда в центре."
+      },
+      {
+        "en": "Belovezhskaya Pushcha",
+        "ru": "Беловежская пуща",
+        "wiki": "Białowieża_Forest",
+        "noteEn": "For a Belarus-side visit, name the entrance near Kamieniuki. Arrange any park activities separately and agree where the road transfer ends.",
+        "noteRu": "Для поездки с белорусской стороны укажите вход у Каменюк. Экскурсии по парку согласуйте отдельно и уточните, где закончится автомобильный маршрут."
+      },
+      {
+        "en": "Minsk Upper Town",
+        "ru": "Верхний город Минска",
+        "wiki": "Minsk",
+        "noteEn": "The Town Hall is a good starting point for the historic centre. Set the pickup on a nearby accessible street after the walking section.",
+        "noteRu": "От ратуши удобно начать прогулку по историческому центру. Для обратной подачи выберите соседнюю улицу, к которой сможет подъехать машина."
+      },
+      {
+        "en": "Vitebsk",
+        "ru": "Витебск",
+        "wiki": "Vitebsk",
+        "noteEn": "Combine the Western Dvina embankment with a museum stop. Send both addresses if your hotel is across the river from the final visit.",
+        "noteRu": "Соедините прогулку по набережной Западной Двины с посещением музея. Если гостиница на другом берегу, передайте водителю оба адреса."
+      },
+      {
+        "en": "Berezinsky Reserve",
+        "ru": "Березинский заповедник",
+        "wiki": "Berezinsky_Biosphere_Reserve",
+        "noteEn": "Choose the visitor centre or a booked guided activity as your destination. A reserve boundary on a map is too broad for a useful pickup.",
+        "noteRu": "Укажите визит-центр или место начала заказанной экскурсии. Граница заповедника на карте слишком обширна для точной встречи."
+      }
+    ]
+  },
+  {
+    "ogSlug": "group-vip-travel-guide",
+    "pageType": "other",
+    "pathRu": "/путеводитель-групповые-вип-поездки",
+    "pathEn": "/group-vip-travel-guide",
+    "titleRu": "Групповые и VIP-трансферы: десять вариантов поездки | ComfortLine",
+    "titleEn": "Group and VIP transfers: ten trips worth planning together | ComfortLine",
+    "descRu": "Для конференции, замковой экскурсии и лыжных выходных нужны разные машины и места встречи. Укажите число гостей, багаж и количество адресов подачи.",
+    "descEn": "A conference, castle visit and ski weekend call for different vehicles and meeting points. Choose a destination, then tell us how many people, bags and separate pickups to allow for.",
+    "h1En": "Group and VIP transfers: ten trips worth planning together",
+    "h1Ru": "Групповые и VIP-трансферы: десять вариантов поездки",
+    "introRu": "Для конференции, замковой экскурсии и лыжных выходных нужны разные машины и места встречи. Укажите число гостей, багаж и количество адресов подачи.",
+    "introEn": "A conference, castle visit and ski weekend call for different vehicles and meeting points. Choose a destination, then tell us how many people, bags and separate pickups to allow for.",
+    "extraEn": [
+      "Gdańsk conference venues",
+      "Białka Tatrzańska",
+      "Jūrmala spa hotels"
+    ],
+    "extraRu": [
+      "Конференц-площадки Гданьска",
+      "Бялка-Татшаньска",
+      "Спа-отели Юрмалы"
+    ],
+    "reddit": "https://www.reddit.com/comments/1ofbbvd",
+    "tripadvisor": "https://www.tripadvisor.com/Attraction_Review-g277802-d27519251-Reviews-Trakai_Island_Castle-Trakai_Vilnius_County.html",
+    "destinations": [
+      {
+        "en": "Warsaw",
+        "ru": "Варшава",
+        "wiki": "Warsaw",
+        "noteEn": "For conferences, send the venue hall and delegate entrance. Two teams arriving on different flights may need separate pickups even at the same hotel.",
+        "noteRu": "Для конференции укажите павильон и вход для участников. Группам с разных рейсов могут потребоваться отдельные встречи, даже если отель общий."
+      },
+      {
+        "en": "Riga",
+        "ru": "Рига",
+        "wiki": "Latvian_National_Opera",
+        "noteEn": "For an opera evening, agree a meeting street before the performance. A party leaving together needs a different pickup plan from guests dining afterwards.",
+        "noteRu": "Для вечера в опере выберите улицу для встречи до спектакля. Уточните, кто уезжает сразу, а кто остаётся на ужин."
+      },
+      {
+        "en": "Vilnius",
+        "ru": "Вильнюс",
+        "wiki": "Cathedral_Square,_Vilnius",
+        "noteEn": "For a Cathedral Square walking tour, separate the guide meeting point from the vehicle pickup. Ask about short walking distances for older guests.",
+        "noteRu": "Для экскурсии по Кафедральной площади разделите место встречи с гидом и посадки в машину. Для пожилых гостей уточните длину пешего участка."
+      },
+      {
+        "en": "Tallinn",
+        "ru": "Таллин",
+        "wiki": "Tallinn_Old_Town",
+        "noteEn": "Cobbled streets make wheeled luggage awkward. Drop bags at the hotel before a group walk and meet the driver at an agreed Old Town entrance.",
+        "noteRu": "По брусчатке неудобно катить чемоданы. Оставьте вещи в отеле до прогулки и назначьте общую встречу у выбранного входа в Старый город."
+      },
+      {
+        "en": "Trakai",
+        "ru": "Тракай",
+        "wiki": "Trakai_Island_Castle",
+        "noteEn": "The final approach to the island castle is on foot over bridges. Give groups a shore-side meeting point and allow time for photos on the crossing.",
+        "noteRu": "К островному замку идут пешком по мостам. Для группы обозначьте место сбора на берегу и оставьте время на фотографии по дороге."
+      },
+      {
+        "en": "Druskininkai",
+        "ru": "Друскининкай",
+        "wiki": "Druskininkai",
+        "noteEn": "Spa groups often split between hotels and treatment buildings. Confirm each reception and the first appointment time before setting pickup order.",
+        "noteRu": "У спа-группы отель и лечебный корпус могут быть по разным адресам. Для порядка высадки уточните регистратуру и время первой процедуры."
+      },
+      {
+        "en": "Silichy",
+        "ru": "Силичи",
+        "wiki": "Silichy",
+        "noteEn": "Count ski bags as well as passengers. Separate rental collection from the first lesson when agreeing a morning arrival.",
+        "noteRu": "Считайте лыжные чехлы отдельно от пассажиров. Между приездом в прокат и первым занятием оставьте время на подбор снаряжения."
+      },
+      {
+        "en": "Zakopane",
+        "ru": "Закопане",
+        "wiki": "Zakopane",
+        "noteEn": "Name the lift base or chalet instead of simply requesting the Tatras. Tell us the longest ski bag and whether equipment stays with the vehicle.",
+        "noteRu": "Укажите нижнюю станцию подъёмника или шале. Сообщите длину самого большого лыжного чехла и нужно ли оставлять снаряжение в машине."
+      },
+      {
+        "en": "Brest Railway Museum",
+        "ru": "Железнодорожный музей Бреста",
+        "wiki": "Brest_Railway_Museum",
+        "noteEn": "For families interested in locomotives, pair the museum with one other stop. Confirm child seat sizes and a lunch break before departure.",
+        "noteRu": "С детьми удобно объединить осмотр локомотивов с одной другой остановкой. До выезда согласуйте детские кресла и перерыв на обед."
+      },
+      {
+        "en": "Nesvizh",
+        "ru": "Несвиж",
+        "wiki": "Nesvizh_Castle",
+        "noteEn": "For a wedding or photography party, give separate addresses for preparations, portraits and dinner. Agree who travels with dresses and equipment.",
+        "noteRu": "Для свадьбы или съёмки укажите адреса сборов, фотосессии и ужина. Заранее решите, в какой машине поедут наряды и оборудование."
+      }
+    ]
+  },
+  {
+    "ogSlug": "europe-private-transfer-guide",
+    "pageType": "other",
+    "pathRu": "/путеводитель-трансферы-по-европе",
+    "pathEn": "/europe-private-transfer-guide",
+    "titleRu": "Индивидуальные трансферы из Минска по Европе | ComfortLine",
+    "titleEn": "Private transfers across Europe from Minsk | ComfortLine",
+    "descRu": "Десять городских маршрутов от Балтики до Сены. Выберите пешую часть прогулки, затем согласуйте автомобильный маршрут с учётом отеля и дальнейшей поездки.",
+    "descEn": "Ten city itineraries, from Baltic old towns to the Seine. Start with the part you want to explore on foot, then build the road journey around your hotel and onward connection.",
+    "h1En": "Private transfers across Europe from Minsk",
+    "h1Ru": "Индивидуальные трансферы из Минска по Европе",
+    "introRu": "Десять городских маршрутов от Балтики до Сены. Выберите пешую часть прогулки, затем согласуйте автомобильный маршрут с учётом отеля и дальнейшей поездки.",
+    "introEn": "Ten city itineraries, from Baltic old towns to the Seine. Start with the part you want to explore on foot, then build the road journey around your hotel and onward connection.",
+    "extraEn": [
+      "Pärnu",
+      "Tartu",
+      "Katowice",
+      "Poznań",
+      "Klaipėda",
+      "Ventspils"
+    ],
+    "extraRu": [
+      "Пярну",
+      "Тарту",
+      "Катовице",
+      "Познань",
+      "Клайпеда",
+      "Вентспилс"
+    ],
+    "reddit": "https://www.reddit.com/comments/1ofbbvd",
+    "tripadvisor": "https://www.tripadvisor.com/AttractionProductReview-g274958-d11470381-2_Hour_Tallinn_Old_Town_Walking_Tour-Tallinn_Harju_County.html",
+    "destinations": [
+      {
+        "en": "Vilnius",
+        "ru": "Вильнюс",
+        "wiki": "Vilnius_Old_Town",
+        "noteEn": "Base yourself in the old town for a walking day, then use a separate half or full day for Trakai. Give the hotel entrance for luggage drop-off.",
+        "noteRu": "Остановитесь в Старом городе для пешей прогулки, а Тракаю посвятите отдельную часть дня. Для выгрузки багажа укажите вход в отель."
+      },
+      {
+        "en": "Warsaw",
+        "ru": "Варшава",
+        "wiki": "Warsaw_Old_Town",
+        "noteEn": "Plan Castle Square and the reconstructed old town on foot. Choose your return pickup near your final stop rather than walking back with bags.",
+        "noteRu": "Замковую площадь и восстановленный Старый город удобнее осмотреть пешком. Подберите место обратной подачи у конца прогулки."
+      },
+      {
+        "en": "Riga",
+        "ru": "Рига",
+        "wiki": "Vecrīga",
+        "noteEn": "Pair an Old Town walk with the Art Nouveau district as a second stop. Decide which neighbourhood is closest to your dinner reservation.",
+        "noteRu": "После Старого города выделите отдельную остановку для квартала модерна. Завершите прогулку в районе, где забронирован ужин."
+      },
+      {
+        "en": "Tallinn",
+        "ru": "Таллин",
+        "wiki": "Toompea",
+        "noteEn": "Upper Town viewpoints and lower Town Hall Square involve changes of level. Start at the high end if your party prefers a downhill walk.",
+        "noteRu": "Между смотровыми площадками Вышгорода и Ратушной площадью перепад высоты. Для прогулки преимущественно под уклон начните сверху."
+      },
+      {
+        "en": "Kaunas",
+        "ru": "Каунас",
+        "wiki": "Kaunas",
+        "noteEn": "Old Town and the avenue of Laisvės alėja work as a linear walk. Agree opposite ends for arrival and departure to avoid doubling back.",
+        "noteRu": "Старый город и аллею Лайсвес можно пройти одним маршрутом. Согласуйте высадку и посадку в разных концах прогулки."
+      },
+      {
+        "en": "Gdańsk",
+        "ru": "Гданьск",
+        "wiki": "Gdańsk",
+        "noteEn": "Walk the Motława waterfront for views of the historic crane. A Sopot extension changes the return location; include it in your initial enquiry.",
+        "noteRu": "С набережной Мотлавы виден исторический кран Журав. Если продолжаете путь в Сопот, включите его в заявку, чтобы учесть обратную подачу."
+      },
+      {
+        "en": "Kraków",
+        "ru": "Краков",
+        "wiki": "Main_Square,_Kraków",
+        "noteEn": "Link the Main Market Square and Wawel on foot. Ask the hotel for its vehicle entrance before arranging a pickup in the historic centre.",
+        "noteRu": "Рыночную площадь и Вавель удобно соединить пешей прогулкой. До заказа машины уточните в отеле доступный для транспорта подъезд."
+      },
+      {
+        "en": "Prague",
+        "ru": "Прага",
+        "wiki": "Charles_Bridge",
+        "noteEn": "Use Charles Bridge as the walking link between Old Town and Malá Strana. Choose the bank where you want to finish before agreeing a pickup.",
+        "noteRu": "Карлов мост соединяет Старе-Место и Малу-Страну пешком. Для встречи выберите берег, на котором хотите закончить день."
+      },
+      {
+        "en": "Berlin",
+        "ru": "Берлин",
+        "wiki": "Brandenburg_Gate",
+        "noteEn": "Pair the Brandenburg Gate with nearby Tiergarten on a walking stop. Share a specific hotel or station entrance for onward travel across the city.",
+        "noteRu": "Бранденбургские ворота удобно объединить с прогулкой по Тиргартену. Для поездки дальше по городу укажите конкретный вход в отель или вокзал."
+      },
+      {
+        "en": "Paris",
+        "ru": "Париж",
+        "wiki": "Champ_de_Mars",
+        "noteEn": "Plan the Seine and Eiffel Tower as a walking segment. For a long-distance request, give overnight stops and the final arrondissement before asking for a quote.",
+        "noteRu": "Сену и Эйфелеву башню лучше соединить пешей прогулкой. В заявке на дальний маршрут укажите ночёвки и конечный округ Парижа."
+      }
+    ]
+  }
+]

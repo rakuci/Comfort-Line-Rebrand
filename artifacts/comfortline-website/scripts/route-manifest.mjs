@@ -494,6 +494,7 @@ function collectBlogRoutes() {
 // ----------------------------------------------------------------------------
 
 const manualRoutes = [
+  ...JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/journey-guides.json"), "utf8")),
   {
     ogSlug: "belarus-city-transfers",
     pageType: "other",

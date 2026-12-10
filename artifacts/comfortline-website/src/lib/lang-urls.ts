@@ -1,5 +1,6 @@
 import { ARTICLES } from "@/data/blog-articles";
 
+import journeyGuides from "@/data/journey-guides.json";
 import cityRoutes from "@/data/belarus-city-route-pages.json";
 
 type Lang = "ru" | "en";
@@ -53,6 +54,7 @@ const RU_TO_EN: Record<string, string> = {
   "/трансфер-минск-тракай":              "/minsk-trakai-transfer",
   "/трансфер-минск-клайпеда":            "/minsk-klaipeda-transfer",
   "/трансфер-минск-друскининкай":        "/minsk-druskininkai-transfer",
+  ...Object.fromEntries(journeyGuides.map(g => [g.pathRu, g.pathEn])),
   ...Object.fromEntries(cityRoutes.map((route) => [route.pathRu, route.pathEn])),
   "/трансферы-по-городам-беларуси": "/belarus-city-transfers",
   "/блог":                               "/blog",

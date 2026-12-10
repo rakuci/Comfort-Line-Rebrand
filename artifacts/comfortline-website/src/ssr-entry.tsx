@@ -1,3 +1,5 @@
+import journeyGuides from "@/data/journey-guides.json";
+import JourneyGuide from "@/components/JourneyGuide";
 // Build-time SSR entry used ONLY by scripts/prerender.mjs (via Vite's
 // ssrLoadModule). It renders actual page component markup into a static
 // HTML string for search engines / crawlers.
@@ -214,6 +216,9 @@ function SsrRouter() {
       <Route path="/трансфер-минск-друскининкай" component={MinskDruskininkaiTransferPage} />
 
       <Route path="/трансферы-по-городам-беларуси" component={BelarusCityRoutesIndexPage} />
+      {journeyGuides.flatMap((guide, index) => [guide.pathEn, guide.pathRu].map(path => (
+        <Route key={path} path={path}><JourneyGuide key={path} index={index} /></Route>
+      )))}
       <Route path="/belarus-city-transfers" component={BelarusCityRoutesIndexPage} />
       {cityRoutePages.flatMap((route) => [
         <Route key={route.pathRu} path={route.pathRu} component={BelarusCityRoutePage} />,
