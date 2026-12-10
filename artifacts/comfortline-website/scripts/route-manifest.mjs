@@ -493,8 +493,7 @@ function collectBlogRoutes() {
 // and (for /en, /en/faq, etc.) real SSR-rendered English markup.
 // ----------------------------------------------------------------------------
 
-const manualRoutes = [
-  ...JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/journey-guides.json"), "utf8")),
+const staticRoutes = [
   {
     ogSlug: "belarus-city-transfers",
     pageType: "other",
@@ -618,6 +617,8 @@ export function validateRouteMetadata(routes) {
  * guaranteed to cover every route referenced elsewhere in the build.
  */
 export function collectAllRoutes() {
+  const journeyGuides = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/journey-guides.json"), "utf8"));
+  const manualRoutes = [...staticRoutes, ...journeyGuides];
   const autoRoutes = [...collectAutoRoutes(), ...collectBelarusCityRoutes()];
   const vehicleRoutes = collectVehicleRoutes();
   const { blogIndexRoute, blogArticleRoutes } = collectBlogRoutes();
