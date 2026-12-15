@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowRight, ArrowRightLeft } from "lucide-react";
+import { ArrowRight, ArrowRightLeft, PlaneTakeoff } from "lucide-react";
 import { useLang } from "@/context/language-context";
 import { getAlternateLangHref } from "@/lib/lang-urls";
 import { BookingModal } from "./BookingModal";
@@ -30,6 +30,13 @@ export function Services() {
             ))}
           </div>
           <h3 className="mt-12 mb-5 text-2xl font-bold">{ru ? "Трансферы из Минска и обратно" : "Transfers to and from Minsk"}</h3>
+          <a href={href("/minsk-vilnius-airport")} className="mb-3 flex items-center gap-4 rounded-2xl border border-primary/30 bg-primary/5 p-4 transition-colors hover:border-primary sm:p-5">
+            <PlaneTakeoff aria-hidden="true" className="shrink-0 text-primary" />
+            <span>
+              <span className="block font-semibold">{ru ? "Трансфер Минск — аэропорт Вильнюса (VNO)" : "Minsk to Vilnius Airport (VNO) private transfer"}</span>
+              <span className="mt-1 block text-sm text-muted-foreground">{ru ? "Подача по адресу круглосуточно. Сравните цены за машину и согласуйте выезд к рейсу." : "24/7 pickup at your address. Compare fares per car and plan pickup for your flight."}</span>
+            </span>
+          </a>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
             {capitals.map(([path, en, rus], index) => (
               <a key={path} href={href(path)} className="group flex flex-col items-center gap-3 rounded-2xl border border-border bg-card px-2 py-5 text-center hover:border-primary">
