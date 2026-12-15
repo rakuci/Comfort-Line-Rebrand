@@ -2,10 +2,11 @@ import { MapPin, ShieldCheck, Landmark } from "lucide-react";
 import { RouteLandingPage, RoutePageData } from "./route-landing-page";
 
 const data: RoutePageData = {
+  showReverseBooking: true,
   ru: {
     badge: "Трансфер Минск — Вильнюс — Минск",
 
-    title: "Трансфер Минск — Вильнюс и Вильнюс — Минск",
+    title: "Трансфер Минск — Вильнюс от двери до двери",
 
     subtitle:
       "Индивидуальный трансфер между Минском и Вильнюсом в обе стороны. Укажите адрес в Старом городе, отель или нужный вокзал. Если вы приезжаете поездом или автобусом, сообщите время прибытия.",
@@ -170,7 +171,7 @@ const data: RoutePageData = {
   en: {
     badge: "Minsk — Vilnius — Minsk Transfer",
 
-    title: "Minsk to Vilnius and Vilnius to Minsk Transfer",
+    title: "Minsk to Vilnius private transfer in either direction",
 
     subtitle:
       "Travel between Minsk and Vilnius Old Town, a hotel or a city address in either direction. For a station pickup, specify the rail or bus station and your arrival time.",
@@ -334,16 +335,16 @@ const data: RoutePageData = {
 
   seo: {
     titleRu:
-      "Трансфер Вильнюс — Минск и обратно 24/7 | ComfortLine",
+      "Трансфер Минск — Вильнюс и обратно | Такси до адреса",
 
     titleEn:
-      "Private Vilnius to Minsk & Return Transfer | ComfortLine",
+      "Minsk to Vilnius & Vilnius to Minsk | Private Taxi Transfer",
 
     descRu:
-      "Трансфер Вильнюс — Минск и Минск — Вильнюс от двери до двери. Поездка между городами от €249 за автомобиль. Итоговую стоимость подтверждает водитель.",
+      "Такси Минск — Вильнюс и Вильнюс — Минск от 249 € за машину. Подача к отелю, дому или вокзалу. Оплата в BYN. Водитель подтвердит цену до выезда.",
 
     descEn:
-      "Private Vilnius to Minsk and Minsk to Vilnius transfer. City-to-city fares start at €249 per vehicle. Your driver confirms the final fare.",
+      "Book a private taxi from Minsk to Vilnius or Vilnius to Minsk. Hotel, home or station pickup starting at €249 per car. Pay in BYN only.",
 
     pathRu: "/трансфер-минск-вильнюс",
     pathEn: "/minsk-vilnius-transfer",

@@ -229,6 +229,18 @@ export default function MinskVilniusAirportPage() {
               ? "Оплата только в BYN. Евро указаны для справки. Цена зависит от даты, адреса и класса машины. По вашей заявке водитель подтвердит итоговую сумму до выезда."
               : "Payment in BYN only. Euros are shown for reference. The fare depends on your date, address and vehicle. On request, your driver will confirm the final price before departure."}</p>
           </div>
+          <button
+            type="button"
+            onClick={() => window.dispatchEvent(new CustomEvent("open-booking-modal", {
+              detail: {
+                prefilledFrom: isRu ? "Аэропорт Вильнюса (VNO)" : "Vilnius Airport (VNO)",
+                prefilledTo: isRu ? "Минск" : "Minsk",
+              },
+            }))}
+            className="mb-4 min-h-11 text-left text-sm font-semibold text-primary underline underline-offset-4"
+          >
+            {isRu ? "Заказать обратный трансфер из аэропорта Вильнюса в Минск" : "Book a return transfer from Vilnius Airport to Minsk"}
+          </button>
           <CityAirportLinks lang={lang} pathEn="/minsk-vilnius-airport" />
           <RouteFareTable rate={rate} lang={lang} cityRoute={fareRoute} from={isRu ? "Минск" : "Minsk"} to="VNO" />
         </div>
@@ -351,6 +363,10 @@ export default function MinskVilniusAirportPage() {
               </li>
             ))}
           </ul>
+          <a className="mt-5 block text-sm text-primary underline underline-offset-4"
+            href={isRu ? "/блог/как-добраться-до-аэропорта-вильнюса" : "/blog/how-to-get-to-vilnius-airport-from-minsk"}>
+            {isRu ? "Сравнить расходы на автобус и такси для одного, двух и трёх пассажиров" : "Compare coach and private taxi costs for one, two or three travellers"}
+          </a>
           <a className="mt-5 inline-block text-sm text-primary underline underline-offset-4" href="https://vilnius-airport.lt/en/before-flight/check-in-and-baggage/check-in-at-the-airport/">
             {isRu ? "Регистрация на рейс на сайте аэропорта Вильнюса (англ.)" : "Check-in guidance from Vilnius Airport"}
           </a>

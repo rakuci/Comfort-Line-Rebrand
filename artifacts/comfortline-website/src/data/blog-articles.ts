@@ -15,6 +15,7 @@ export type Block = (
   | { type: "table"; headers: string[]; rows: string[][] }
   | { type: "link"; href: string; label: string; description?: string }
   | { type: "img"; src: string; alt: string; caption?: string }
+  | { type: "vilniusAirportBudget"; lang: "ru" | "en" }
   | { type: "warsawFares"; lang: "ru" | "en" }
   | { type: "liveQueue" }
   | { type: "borderChecker" }
@@ -1580,90 +1581,80 @@ export const ARTICLES: Article[] = [
   {
     slug: "как-добраться-до-аэропорта-вильнюса",
     slugEn: "how-to-get-to-vilnius-airport-from-minsk",
-    titleEn: "Minsk to Vilnius Airport: Travel Options",
-    descriptionEn: "Complete guide to reaching Vilnius Airport from Minsk in 2026: private transfer, bus, minibus — travel times, prices and an honest comparison.",
+    seoTitle: "Минск — аэропорт Вильнюса: автобус или такси?",
+    seoTitleEn: "Minsk to Vilnius Airport by Bus or Taxi | Cost Guide",
+    titleEn: "How to get from Minsk to Vilnius Airport by bus or private taxi",
+    descriptionEn: "Compare coach, shuttle and private transfer costs for one to three travellers. Plan your border crossing, early flight and drop-off at Vilnius Airport (VNO).",
     ogSlug: "blog-kak-dobratsya-do-vno",
-    title: "Минск — аэропорт Вильнюса: как добраться",
-    description:
-      "Все способы добраться из Минска в аэропорт Вильнюса (VNO) в 2026: трансфер, такси, автобус, личное авто. Сравнение цены, времени и удобства.",
-    intro:
-      "Аэропорт Вильнюса (VNO) — самый удобный международный хаб для жителей Беларуси. Из Минска до VNO ~175 км. Ниже сравниваем все варианты, как туда добраться.",
+    title: "Как добраться из Минска в аэропорт Вильнюса на автобусе или такси",
+    description: "Сравните расходы на автобус, маршрутку и трансфер из Минска в аэропорт Вильнюса для одного, двух и трёх пассажиров. Как спланировать выезд к утреннему рейсу.",
+    intro: "Сначала проверьте конечную остановку. Если в билете указан автовокзал Вильнюса, на дорогу до аэропорта VNO понадобятся дополнительное время и отдельный билет или такси. Для раннего вылета важна и дата выезда из Минска.",
     dateISO: "2026-03-15",
-    readingMin: 5,
+    dateModified: "2026-12-15",
+    readingMin: 3,
     category: "Аэропорт",
     tags: ["VNO", "Вильнюс", "аэропорт"],
     body: [
-      { type: "h2", text: "Сравнение вариантов" },
+      { type: "h2", text: "Автобус, маршрутка или индивидуальный трансфер?" },
       {
         type: "table",
-        headers: ["Способ", "Время", "Стоимость", "Комфорт"],
+        headers: ["Транспорт", "Что входит в расчёт", "Что уточнить"],
         rows: [
-          ["Личный трансфер ComfortLine", "3–5 ч", "По запросу", "★★★★★"],
-          ["Сборное такси", "4–6 ч", "Дешевле трансфера", "★★★"],
-          ["Автобус Минск–Вильнюс", "5–7 ч", "Самый бюджетный", "★★"],
-          ["Личное авто", "3–5 ч", "Топливо + парковка", "★★★★"],
+          ["Автобус", "Билеты на всех, дорога до автовокзала, доплата за багаж", "Есть ли остановка у VNO именно на вашем рейсе?"],
+          ["Сборная маршрутка", "Цена за место и возможная доплата за чемоданы", "Где посадка и сколько остановок до аэропорта?"],
+          ["Индивидуальное такси", "Стоимость машины от вашего адреса до терминала", "Поместятся ли чемоданы, коляска и детское кресло?"],
         ],
       },
-      { type: "h2", text: "Трансфер: плюсы и минусы" },
-      {
-        type: "p",
-        text:
-          "Индивидуальный трансфер — самый предсказуемый вариант. Подача от двери в назначенное время, заранее согласованная стоимость, водитель помогает на границе и с багажом. Подходит, если нужно быть уверенным во времени или едет семья с детьми.",
-      },
-      { type: "h2", text: "Сборное такси и автобус" },
-      {
-        type: "p",
-        text:
-          "Дешевле, но менее предсказуемо. Сборные машины ждут заполнения, могут собирать пассажиров по нескольким адресам в Минске. Автобусы ходят по расписанию, но останавливаются в общем потоке на КПП и могут стоять дольше из-за группового досмотра.",
-      },
-      { type: "h2", text: "Личное авто" },
-      {
-        type: "p",
-        text:
-          "Перед поездкой проверьте допуск автомобиля в Литву, особенно на номерах BY, и оформите действующее в ЕС автострахование: белорусская «Зелёная карта» не заменяет пограничный полис. Добавьте расходы на парковку и топливо; короткая поездка не освобождает от ограничений.",
-      },
-      { type: "link", href: "/блог/как-въехать-в-беларусь-на-автомобиле-2026", label: "Поездка на машине: правила въезда и возвращения", description: "Номера BY, санкции и страховка — отдельно от выбора транспорта до аэропорта." },
-      {
-        type: "callout",
-        text:
-          "Если для вас важно успеть на рейс без сюрпризов — индивидуальный трансфер ComfortLine. Заказ онлайн или по телефону, расчёт в ближайшее время.",
-      },
+      { type: "h2", text: "Во сколько обойдётся поездка на одного, двоих или троих?" },
+      { type: "vilniusAirportBudget", lang: "ru" },
+      { type: "p", text: "Для сравнения возьмите полную сумму за автобус на вашу дату. Например, если вы едете вдвоём, прибавьте к двум билетам одно такси до автовокзала и одну поездку от конечной остановки до VNO, если автобус не заезжает в аэропорт." },
+      { type: "link", href: "/трансфер-минск-вильнюс-аэропорт", label: "Трансфер Минск — аэропорт Вильнюса (VNO)", description: "Сравнить цены по классам автомобилей и запросить время подачи." },
+      { type: "h2", text: "Если самолёт вылетает в 07:00" },
+      { type: "ol", items: [
+        "Сверьте дату и время в билете. Если авиакомпания рекомендует приехать за два часа, к 05:00 по Вильнюсу нужно быть в терминале.",
+        "Переведите это время в минское на дату поездки. Учтите время в дороге, проверки с обеих сторон границы и запас на очередь. Подача может понадобиться накануне.",
+        "Если опоздание означает потерю дорогого билета, сравните стоимость ночёвки у аэропорта с ценой нового перелёта.",
+      ] },
+      { type: "link", href: "/блог/граница-беларусь-литва", label: "Переходы на границе Беларуси и Литвы", description: "Что проверить до выезда и почему очередь может измениться." },
+      { type: "h2", text: "Где выйти у терминала вылета" },
+      { type: "p", text: "Зона Kiss & Fly предназначена для короткой остановки у терминала вылета. Перед выходом проверьте документы, ручную кладь и багажник. Если нужна помощь от машины до стойки регистрации, согласуйте её до поездки." },
+      { type: "link", href: "https://vilnius-airport.lt/en/transportation/kiss-fly-area/", label: "Схема высадки у VNO на сайте аэропорта" },
+      { type: "h2", text: "Если едете на своей машине" },
+      { type: "p", text: "Проверьте, можно ли въехать на вашем автомобиле и какая страховка нужна. К топливу добавьте парковку за все дни поездки и дорогу обратно." },
+      { type: "link", href: "/блог/как-въехать-в-беларусь-на-автомобиле-2026", label: "Правила въезда и возвращения на автомобиле" },
+      { type: "callout", text: "Пример заявки: «Из Минска, ул. Немига, до VNO. Вылет 18 января в 07:00 по Вильнюсу. Два взрослых, ребёнок четырёх лет, два чемодана и коляска. Нужны детское кресло, расчёт стоимости в BYN и время подачи»." },
     ],
     categoryEn: "Airport",
-    introEn:
-      "Vilnius Airport (VNO) is the most convenient international hub for Belarusian travellers. Minsk to VNO is around 175 km. Here we compare all the options for getting there.",
+    introEn: "Check the final stop before buying a ticket. A coach to Vilnius bus station may leave you with another ride to the airport. For an early flight, the day you leave Minsk matters as much as the departure time on your ticket.",
     bodyEn: [
-      { type: "h2", text: "Options Compared" },
+      { type: "h2", text: "Coach, shared shuttle or private transfer?" },
       {
         type: "table",
-        headers: ["Option", "Time", "Price", "Comfort"],
+        headers: ["Transport", "What to include", "What to check"],
         rows: [
-          ["Private transfer ComfortLine", "3–5 h", "On request", "★★★★★"],
-          ["Shared taxi", "4–6 h", "Less than private transfer", "★★★"],
-          ["Bus Minsk–Vilnius", "5–7 h", "Most budget-friendly", "★★"],
-          ["Own car", "3–5 h", "Fuel + parking", "★★★★"],
+          ["Coach", "All tickets, travel to the station and baggage fees", "Does this particular service stop at VNO?"],
+          ["Shared shuttle", "Seats and any luggage charges", "Where do you board and how many pickups are planned?"],
+          ["Private taxi", "One vehicle from your address to departures", "Will the suitcases, stroller and child seat fit?"],
         ],
       },
-      { type: "h2", text: "Private Transfer: Pros and Cons" },
-      {
-        type: "p",
-        text: "A private transfer is the most predictable option. Door-to-door pick-up at an agreed time, a price confirmed in advance, and a driver who assists at the border and with luggage. Ideal when you need certainty about timing or are travelling as a family with children.",
-      },
-      { type: "h2", text: "Shared Taxi and Bus" },
-      {
-        type: "p",
-        text: "Cheaper, but less predictable. Shared vehicles wait until full and may collect passengers at several addresses across Minsk. Buses run on a fixed schedule but stop in the common queue at the checkpoint and can be delayed by group passport inspections.",
-      },
-      { type: "h2", text: "Own Car" },
-      {
-        type: "p",
-        text: "Check whether your car may enter Lithuania, especially on BY plates, and arrange motor insurance valid in the EU: a Belarusian Green Card does not replace frontier insurance. Add parking and fuel costs; a short trip does not exempt you from restrictions.",
-      },
-      { type: "link", href: "/blog/driving-to-belarus-by-car-2026-rules-checker", label: "Driving guide: entry and return rules", description: "BY plates, sanctions and insurance — separate from choosing airport transport." },
-      {
-        type: "callout",
-        text: "If catching your flight without surprises matters — choose a private ComfortLine transfer. Book online or by phone; quote shortly.",
-      },
+      { type: "h2", text: "How much does the ride cost for one, two or three people?" },
+      { type: "vilniusAirportBudget", lang: "en" },
+      { type: "p", text: "Compare the full cost for your travel date. For two travellers, add two coach tickets, one taxi to the bus station in Minsk and one onward ride to VNO if the coach ends in central Vilnius." },
+      { type: "link", href: "/minsk-vilnius-airport", label: "Minsk to Vilnius Airport private taxi transfer", description: "Compare vehicle classes and request a pickup time for your flight." },
+      { type: "h2", text: "Planning for a 07:00 flight from Vilnius" },
+      { type: "ol", items: [
+        "Check the flight date and time. If your airline recommends arriving two hours early, aim to be inside the terminal by 05:00 Vilnius time.",
+        "Convert that deadline to Minsk time for your travel date. Work backwards to allow for driving, checks on both sides of the border and extra time for queues. Pickup may fall on the previous day.",
+        "If missing the flight would mean losing an expensive ticket, compare an overnight stay near VNO with the cost of rebooking.",
+      ] },
+      { type: "link", href: "/blog/belarus-lithuania-border-crossing-guide", label: "Belarus–Lithuania border crossings", description: "What to check before setting off and how queues can affect your journey." },
+      { type: "h2", text: "Where to get out at departures" },
+      { type: "p", text: "Kiss & Fly is the short-stop area beside the departures terminal. Check your documents, cabin bags and the boot before your driver leaves. Arrange any assistance you need between the car and check-in in advance." },
+      { type: "link", href: "https://vilnius-airport.lt/en/transportation/kiss-fly-area/", label: "Official Vilnius Airport drop-off map" },
+      { type: "h2", text: "Driving your own car" },
+      { type: "p", text: "Check vehicle eligibility and insurance before driving. Include parking for the full trip and the return journey in your budget." },
+      { type: "link", href: "/blog/driving-to-belarus-by-car-2026-rules-checker", label: "Driving guide for entry and return travel" },
+      { type: "callout", text: "Sample request: “Pickup on Nemiga Street, Minsk, to VNO. Flight on 18 January at 07:00 Vilnius time. Two adults, a four-year-old, two suitcases and a stroller. Please confirm a child seat, pickup time and the fare in BYN.”" },
     ],
     related: ["граница-беларусь-литва", "какой-кпп-выбрать", "трансфер-с-детьми"],
     ctaRoute: { label: "Заказать трансфер Минск — Вильнюс (VNO)", labelEn: "Book Minsk–Vilnius (VNO) transfer", path: "/трансфер-минск-вильнюс-аэропорт", pathEn: "/minsk-vilnius-airport" },

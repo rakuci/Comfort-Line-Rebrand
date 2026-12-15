@@ -9,13 +9,23 @@
     <description>Гайды, лайфхаки и аналитика о трансферах из Минска в аэропорты ЕС, прохождении границы Беларусь–Литва и поездках по Европе. Опыт водителей ComfortLine с 2015 года.</description>
     <language>ru</language>
     <copyright>© ComfortLine</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
     <ttl>1440</ttl>
     <image>
       <url>https://comfortline.by/favicon-512.png</url>
       <title>ComfortLine</title>
       <link>https://comfortline.by/</link>
     </image>
+
+    <item>
+      <title>Как добраться из Минска в аэропорт Вильнюса на автобусе или такси</title>
+      <link>https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D0%BA%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%B4%D0%BE-%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D0%B0-%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D1%8E%D1%81%D0%B0</link>
+      <guid isPermaLink="true">https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D0%BA%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%B4%D0%BE-%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D0%B0-%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D1%8E%D1%81%D0%B0</guid>
+      <pubDate>Sun, 15 Mar 2026 00:00:00 GMT</pubDate>
+      <dcterms:modified>2026-12-15T00:00:00Z</dcterms:modified>
+      <category>Аэропорт</category>
+      <description>Сравните расходы на автобус, маршрутку и трансфер из Минска в аэропорт Вильнюса для одного, двух и трёх пассажиров. Как спланировать выезд к утреннему рейсу.</description>
+    </item>
 
     <item>
       <title>Поездка в Литву на похороны с российским паспортом</title>
@@ -195,16 +205,6 @@
       <dcterms:modified>2026-03-20T00:00:00Z</dcterms:modified>
       <category>С детьми</category>
       <description>Чек-лист для трансфера с детьми из Минска в аэропорты Европы: документы, кресла, питание в дороге, советы по границе. Опыт водителей ComfortLine.</description>
-    </item>
-
-    <item>
-      <title>Минск — аэропорт Вильнюса: как добраться</title>
-      <link>https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D0%BA%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%B4%D0%BE-%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D0%B0-%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D1%8E%D1%81%D0%B0</link>
-      <guid isPermaLink="true">https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D0%BA%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%D1%81%D1%8F-%D0%B4%D0%BE-%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D0%B0-%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D1%8E%D1%81%D0%B0</guid>
-      <pubDate>Sun, 15 Mar 2026 00:00:00 GMT</pubDate>
-      <dcterms:modified>2026-03-15T00:00:00Z</dcterms:modified>
-      <category>Аэропорт</category>
-      <description>Все способы добраться из Минска в аэропорт Вильнюса (VNO) в 2026: трансфер, такси, автобус, личное авто. Сравнение цены, времени и удобства.</description>
     </item>
   </channel>
 </rss>

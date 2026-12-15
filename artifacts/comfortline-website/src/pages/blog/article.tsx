@@ -1,4 +1,5 @@
 import { RouteFareTable } from "@/components/RouteFareTable";
+import { roundedByn, routeFares } from "@/data/route-fares";
 import { useFareRate } from "@/hooks/use-fare-rate";
 import { useRoute } from "wouter";
 import { motion } from "framer-motion";
@@ -22,6 +23,35 @@ import {
   type Block,
 } from "@/data/blog-articles";
 import { SITE_URL, BUSINESS } from "@/seo/seo-config";
+
+function VilniusAirportBudget({ lang }: { lang: "ru" | "en" }) {
+  const rate = useFareRate();
+  const ru = lang === "ru";
+  const eur = routeFares["/minsk-vilnius-transfer"]!.outbound[0];
+  const byn = roundedByn(eur, rate.bynPerEur);
+  const format = new Intl.NumberFormat(ru ? "ru-BY" : "en-GB", { maximumFractionDigits: 2 });
+  const groups = ru ? ["Один пассажир", "Двое", "Трое"] : ["Solo", "Two travellers", "Three travellers"];
+
+  return (
+    <div className="my-6 rounded-2xl border border-primary/30 bg-card p-5">
+      <p className="font-semibold">{ru
+        ? `Эконом, за машину в одну сторону — от ${eur} € (от ${format.format(byn)} BYN)`
+        : `Economy, one way per car — starting at €${eur} (starting at ${format.format(byn)} BYN)`}</p>
+      <ul className="my-4 grid gap-3 sm:grid-cols-3">
+        {groups.map((label, index) => (
+          <li key={label} className="rounded-xl bg-primary/5 p-3">
+            <span className="block text-sm">{label}</span>
+            <strong className="block text-lg text-primary tabular-nums">≈ {format.format(byn / (index + 1))} BYN</strong>
+            <span className="text-sm text-muted-foreground">{ru ? "на человека" : "per person"}</span>
+          </li>
+        ))}
+      </ul>
+      <p className="text-sm text-muted-foreground">{ru
+        ? "Пример деления начальной цены поровну, если все пассажиры и багаж помещаются в одну машину. Оплата только в BYN за весь автомобиль. Евро указаны для справки. По заявке водитель подтвердит итоговую цену до выезда с учётом даты, адреса и багажа."
+        : "These examples split the starting fare equally if everyone and their bags fit in one car. Payment is for the whole car in BYN only. Euros are for reference. On request, the driver confirms the final fare before departure based on your date, pickup address and luggage."}</p>
+    </div>
+  );
+}
 
 function WarsawArticleFares({ lang }: { lang: "ru" | "en" }) {
   const rate = useFareRate();
@@ -162,6 +192,8 @@ function renderBlock(block: Block, idx: number) {
           )}
         </figure>
       );
+    case "vilniusAirportBudget":
+      return <VilniusAirportBudget key={idx} lang={block.lang} />;
     case "warsawFares":
       return <WarsawArticleFares key={idx} lang={block.lang} />;
     case "liveQueue":
