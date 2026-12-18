@@ -17,6 +17,7 @@ export type Block = (
   | { type: "img"; src: string; alt: string; caption?: string }
   | { type: "vilniusAirportBudget"; lang: "ru" | "en" }
   | { type: "warsawFares"; lang: "ru" | "en" }
+  | { type: "routeChoices"; group: "border" | "customs" | "cash" }
   | { type: "liveQueue" }
   | { type: "borderChecker" }
   | { type: "shoppingEnquiry" }
@@ -380,7 +381,7 @@ export const ARTICLES: Article[] = [
     intro:
       "Граница Беларусь–Литва — это самый востребованный маршрут наших трансферов. Ниже собрано всё, что нужно знать перед поездкой в 2026 году: список рабочих КПП, среднее время прохождения, документы, типичные причины отказа и советы из практики.",
     dateISO: "2026-04-15",
-    dateModified: "2026-10-16",
+    dateModified: "2026-12-18",
     disclaimerBanner: true,
     readingMin: 9,
     category: "Граница",
@@ -435,6 +436,7 @@ export const ARTICLES: Article[] = [
         description: "Лучший источник живой информации об очередях на границе в интернете: официальный сервис мониторинга регистрации транспорта в системе электронной очереди на белорусских КПП, включая Каменный Лог и Бенякони, в реальном времени. Если сайт не открывается — попробуйте зайти через VPN.",
       },
       { type: "liveQueue" },
+      { type: "routeChoices", group: "border" },
       { type: "h3", text: "Лайфхаки от наших водителей" },
       {
         type: "ul",
@@ -520,6 +522,7 @@ export const ARTICLES: Article[] = [
         description: "The best live queue information available online: the official Belarusian customs monitoring service for vehicle registration in the electronic waiting-zone queue at border checkpoints, including Kamenny Log and Benyakoni, updated in real time. If the site doesn't load, try opening it with a VPN.",
       },
       { type: "liveQueue" },
+      { type: "routeChoices", group: "border" },
       { type: "h3", text: "Driver Tips" },
       {
         type: "ul",
@@ -744,7 +747,7 @@ export const ARTICLES: Article[] = [
     intro:
       "Литва, Польша и Латвия применяют санкционные правила ЕС при въезде из Беларуси. Ниже — актуальные лимиты, запреты, отличия по странам и официальные источники для проверки перед поездкой.",
     dateISO: "2026-05-20",
-    dateModified: "2026-07-30",
+    dateModified: "2026-12-18",
     readingMin: 15,
     category: "Таможня",
     categoryEn: "Customs",
@@ -1022,6 +1025,7 @@ export const ARTICLES: Article[] = [
         type: "callout",
         text: "Информация проверена: 30 июля 2026 года. Следующая редакционная проверка: 30 января 2027 года.\n\nПравила могли измениться после указанной даты. Перед выездом откройте официальные источники и проверьте требования повторно.",
       },
+      { type: "routeChoices", group: "customs" },
     ],
     introEn:
       "Lithuania, Poland and Latvia enforce EU sanctions rules on entry from Belarus. Below are current allowances, prohibitions, country-by-country differences and official sources to check before travel.",
@@ -1287,9 +1291,9 @@ export const ARTICLES: Article[] = [
         type: "callout",
         text: "Information verified: 30 July 2026. Next editorial review: 30 January 2027.\n\nRules may have changed since this date. Before travelling, open the official sources above and verify the current requirements.",
       },
+      { type: "routeChoices", group: "customs" },
     ],
     related: ["eu-belarus-shopping-by-car", "граница-беларусь-литва", "какой-кпп-выбрать", "граница-беларусь-польша"],
-    ctaRoute: { label: "Заказать трансфер в Литву, Польшу или Латвию", labelEn: "Book a transfer to Lithuania, Poland or Latvia", path: "/трансфер-минск-вильнюс-аэропорт", pathEn: "/minsk-vilnius-airport" },
   },
 
   {
@@ -2973,7 +2977,7 @@ export const ARTICLES: Article[] = [
     intro:
       "По сообщениям пассажиров, на границе при поездках из Литвы и Латвии в Беларусь €60 на человека часто применяют как фактический предел наличных евро. Это сообщения о практике проверок, а не установленный законом ЕС лимит €60. Вывоз банкнот валют стран ЕС в Беларусь ограничен санкциями, с исключением для необходимых личных нужд путешественника и сопровождающих его ближайших членов семьи. Ни €60, ни сумма меньше €10 000 не гарантируют разрешения на вывоз.",
     dateISO: "2026-06-28",
-    dateModified: "2026-10-17",
+    dateModified: "2026-12-18",
     disclaimerBanner: true,
     readingMin: 7,
     category: "Граница",
@@ -3087,6 +3091,7 @@ export const ARTICLES: Article[] = [
       { type: "link", href: "https://finance.ec.europa.eu/publications/banknotes_en", label: "Еврокомиссия: FAQ о банкнотах", description: "Обновлено 01.08.2025. Разъясняет узкое понимание личных нужд по аналогичному российскому правилу (статья 5i); это пояснение, а не текст белорусской статьи 1za." },
       { type: "link", href: "https://gtk.gov.by/", label: "ГТК Беларуси", description: "Правила наличных на белорусской стороне проверяются независимо от требований ЕС." },
       { type: "info-notice", text: "Источники проверены редакцией 16.10.2026. Дата проверки не является датой принятия закона или подтверждением таможни для вашей поездки. Текущая официальная литовская норма €60 не подтверждена; перед выездом уточняйте сумму и цель у таможни, а актуальную редакцию закона — на EUR-Lex." },
+      { type: "routeChoices", group: "cash" },
     ],
     categoryEn: "Border",
     introEn:
@@ -3193,9 +3198,9 @@ export const ARTICLES: Article[] = [
       { type: "link", href: "https://finance.ec.europa.eu/publications/banknotes_en", label: "European Commission: banknotes FAQ", description: "Updated 1 August 2025. Explains narrow personal use under the analogous Russian provision (Article 5i); explanatory guidance, not the text of Belarus Article 1za." },
       { type: "link", href: "https://gtk.gov.by/", label: "State Customs Committee of Belarus", description: "Check Belarusian-side cash rules independently of EU requirements." },
       { type: "info-notice", text: "Sources inspected by the editorial team on 16 October 2026. This is not a law's adoption date or customs approval for your journey. A current official Lithuanian €60 allowance remains unverified; before departure, confirm your amount and purpose with customs and check EUR-Lex for the latest legislation." },
+      { type: "routeChoices", group: "cash" },
     ],
     related: ["граница-беларусь-литва", "какой-кпп-выбрать", "виза-свободный-въезд-в-беларусь-2026"],
-    ctaRoute: { label: "Забронировать трансфер в Литву или Латвию", labelEn: "Book a transfer to Lithuania or Latvia", path: "/трансфер-в-литву", pathEn: "/lithuania-transfer" },
   },
   {
     slug: "советские-мозаики-минска",

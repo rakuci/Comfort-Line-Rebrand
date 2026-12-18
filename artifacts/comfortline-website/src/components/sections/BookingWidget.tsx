@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useLang } from "@/context/language-context";
 import { BookingModal } from "./BookingModal";
 
-type VehicleClass = "any" | "comfort" | "business" | "premium";
+import { bookingClasses, type VehicleClass } from "@/data/route-fares";
 
 interface PassengerState {
   adults: number;
@@ -82,12 +82,7 @@ export function BookingWidget() {
   const toRef     = useRef<HTMLDivElement>(null);
   const toRefMob  = useRef<HTMLDivElement>(null);
 
-  const classOptions: { key: VehicleClass; label: string }[] = [
-    { key: "any",      label: b.classAny     },
-    { key: "comfort",  label: b.classComfort  },
-    { key: "business", label: b.classBusiness },
-    { key: "premium",  label: b.classPremium  },
-  ];
+  const classOptions = bookingClasses(t.lang, b.classAny, b.classPremium);
 
   const popularDests = b.popularDests;
 
@@ -186,7 +181,7 @@ export function BookingWidget() {
           animate={{ opacity: 1, y: 0, scale: 1 }}
           exit={{ opacity: 0, y: 8, scale: 0.97 }}
           transition={{ duration: 0.15 }}
-          className="absolute top-full left-0 right-0 md:left-auto md:right-0 md:min-w-[320px] mt-2 bg-white border border-gray-200 rounded-xl shadow-2xl z-50 p-5"
+          className="absolute top-full left-0 right-0 md:left-auto md:right-0 md:min-w-[320px] max-h-[65dvh] overflow-y-auto mt-2 bg-white border border-gray-200 rounded-xl shadow-2xl z-50 p-5"
         >
           <div className="flex items-center justify-between mb-1">
             <p className="text-xs text-gray-400">{b.maxPassengers}</p>
@@ -209,7 +204,7 @@ export function BookingWidget() {
             <p className="text-base font-semibold text-gray-800 mb-3">{b.vehicleClass}</p>
             <div className="grid grid-cols-2 gap-2">
               {classOptions.map(opt => (
-                <button key={opt.key} type="button"
+                <button key={opt.key} type="button" aria-pressed={pax.vehicleClass === opt.key}
                   onClick={() => setPax(p => ({ ...p, vehicleClass: opt.key }))}
                   className={`px-3 py-2.5 rounded-xl text-sm font-semibold border transition-colors ${
                     pax.vehicleClass === opt.key

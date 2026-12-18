@@ -126,6 +126,10 @@ async function handleForm(request, env, kind) {
   if (!from || !to || (!email && !phone)) return json({ ok: false, error: "missing_details" }, 400);
   const classes = {
     any: ru ? "Любой" : "Any",
+    economy: ru ? "Эконом" : "Economy",
+    vip: "VIP",
+    comfort_minivan: ru ? "Минивэн Комфорт" : "Comfort minivan",
+    business_minivan: ru ? "Минивэн Бизнес" : "Business minivan",
     comfort: ru ? "Комфорт" : "Comfort",
     business: ru ? "Бизнес" : "Business",
     premium: ru ? "Премиум" : "Premium",

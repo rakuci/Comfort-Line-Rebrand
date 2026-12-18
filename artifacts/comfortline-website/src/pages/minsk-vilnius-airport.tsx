@@ -242,7 +242,7 @@ export default function MinskVilniusAirportPage() {
             {isRu ? "Заказать обратный трансфер из аэропорта Вильнюса в Минск" : "Book a return transfer from Vilnius Airport to Minsk"}
           </button>
           <CityAirportLinks lang={lang} pathEn="/minsk-vilnius-airport" />
-          <RouteFareTable rate={rate} lang={lang} cityRoute={fareRoute} from={isRu ? "Минск" : "Minsk"} to="VNO" />
+          <RouteFareTable rate={rate} lang={lang} cityRoute={fareRoute} from={isRu ? "Минск" : "Minsk"} to="VNO" bookingDestination={isRu ? "Аэропорт Вильнюса (VNO)" : "Vilnius Airport (VNO)"} />
         </div>
       </div>
 

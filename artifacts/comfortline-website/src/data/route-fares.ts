@@ -60,7 +60,37 @@ export const fareClasses = {
   en: ["Economy", "Comfort", "Business", "VIP", "Comfort minivan", "Business minivan"],
 };
 
+export const fareKeys = ["economy", "comfort", "business", "vip", "comfort_minivan", "business_minivan"] as const;
+export type FareClass = typeof fareKeys[number];
+export type VehicleClass = "any" | "premium" | FareClass;
+
+export function bookingClasses(lang: "ru" | "en", anyLabel: string, premiumLabel: string) {
+  return [
+    { key: "any" as const, label: anyLabel },
+    ...fareKeys.map((key, i) => ({ key, label: fareClasses[lang][i] })),
+    { key: "premium" as const, label: premiumLabel },
+  ];
+}
+
 export function roundedByn(eur: number, bynPerEur: number): number {
   // NBRB quotes EUR to four decimal places. Use integer units at the ceiling boundary.
   return Math.ceil(eur * Math.round(bynPerEur * 10000) / 100000) * 10;
+}
+
+const destinations = [
+  { id: "vilnius_city", route: "/minsk-vilnius-transfer", names: ["Вильнюс", "Vilnius"] },
+  { id: "vilnius_airport", route: "/minsk-vilnius-transfer", names: ["Аэропорт Вильнюса (VNO)", "Vilnius Airport (VNO)", "VNO"] },
+  { id: "riga_city", route: "/riga-transfer", names: ["Рига", "Riga"] },
+  { id: "warsaw_city", route: "/warsaw-transfer", names: ["Варшава", "Warsaw"] },
+];
+
+// Only known route identifiers enter analytics. Free-form addresses stay in the booking.
+export function matchFareRoute(from: string, to: string) {
+  const isMinsk = (place: string) => ["Минск", "Minsk"].includes(place.trim());
+  const direction = isMinsk(from) ? "outbound" : isMinsk(to) ? "inbound" : null;
+  if (!direction) return;
+  const place = direction === "outbound" ? to : from;
+  const destination = destinations.find(item => item.names.includes(place.trim()));
+  if (!destination) return;
+  return { id: destination.id, direction, fares: routeFares[destination.route]?.[direction] };
 }

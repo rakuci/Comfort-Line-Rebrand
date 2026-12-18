@@ -10,7 +10,8 @@ import { analyticsPage, trackEvent } from "@/lib/analytics";
 import { PhoneInput } from "@/components/ui/PhoneInput";
 import { useModalFocus } from "@/hooks/use-modal-focus";
 
-type VehicleClass = "any" | "comfort" | "business" | "premium";
+import { useFareRate } from "@/hooks/use-fare-rate";
+import { bookingClasses, fareKeys, matchFareRoute, roundedByn, type VehicleClass } from "@/data/route-fares";
 
 interface PassengerState {
   adults: number;
@@ -24,6 +25,7 @@ interface PassengerState {
 export interface BookingModalProps {
   open: boolean;
   onClose: () => void;
+  prefilledClass?: VehicleClass;
   prefilledDate?: string;
   prefilledPax?: PassengerState;
   routeName?: string;
@@ -62,6 +64,7 @@ function SmallCounter({ label, value, onChange, min = 0, max = 8 }: {
 
 export function BookingModal({
   open, onClose,
+  prefilledClass = "any",
   prefilledDate = "",
   prefilledPax,
   routeName,
@@ -79,7 +82,7 @@ export function BookingModal({
   const citySuggestionsId = useId();
   const dialogRef = useModalFocus(open, onClose);
 
-  const defaultPax: PassengerState = { adults: 1, children: 0, babies: 0, pets: 0, suitcases: 1, vehicleClass: "any" };
+  const defaultPax: PassengerState = { adults: 1, children: 0, babies: 0, pets: 0, suitcases: 1, vehicleClass: prefilledClass };
 
   const [date, setDate] = useState(prefilledDate);
   // A booking may be opened from the hero without first selecting a route.
@@ -110,6 +113,13 @@ export function BookingModal({
 
   useEffect(() => {
     if (!open) return;
+    const preset = matchFareRoute(prefilledFrom, prefilledTo);
+    gtagEvent("booking_form_opened", {
+      route_id: preset?.id ?? "custom",
+      direction: preset?.direction ?? "custom",
+      language: t.lang,
+      vehicle_class: prefilledPax?.vehicleClass ?? prefilledClass,
+    });
     trackEvent("booking_form_opened", {
       page: analyticsPage(),
       language: t.lang,
@@ -125,12 +135,11 @@ export function BookingModal({
     setPhoneResetKey(k => k + 1);
   }, [open]);
 
-  const classOptions: { key: VehicleClass; label: string }[] = [
-    { key: "any",      label: b.classAny     },
-    { key: "comfort",  label: b.classComfort  },
-    { key: "business", label: b.classBusiness },
-    { key: "premium",  label: b.classPremium  },
-  ];
+  const route = matchFareRoute(fromInput, toInput);
+  const rate = useFareRate(open && Boolean(route));
+  const fareIndex = fareKeys.findIndex(key => key === pax.vehicleClass);
+  const startingEur = route?.fares?.[fareIndex];
+  const classOptions = bookingClasses(t.lang, b.classAny, b.classPremium);
 
   const classLabel = classOptions.find(c => c.key === pax.vehicleClass)?.label ?? b.classAny;
   const totalPax   = pax.adults + pax.children + pax.babies;
@@ -145,7 +154,7 @@ export function BookingModal({
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
-    if (!agreed) return;
+    if (!agreed || submitting) return;
     const origin = fromInput.trim();
     const destination = toInput.trim();
     if (!origin || !destination) {
@@ -169,8 +178,15 @@ export function BookingModal({
           lang: t.lang, name, email, phone, comment,
         }),
       });
-      if (res.ok) {
-        gtagEvent("generate_lead", { event_category: "booking" });
+      const result = await res.json().catch(() => ({}));
+      if (res.ok && result?.ok === true) {
+        gtagEvent("generate_lead", {
+          event_category: "booking",
+          route_id: route?.id ?? "custom",
+          direction: route?.direction ?? "custom",
+          language: t.lang,
+          vehicle_class: pax.vehicleClass,
+        });
         trackEvent("booking_submitted", {
           page: analyticsPage(),
           language: t.lang,
@@ -183,7 +199,6 @@ export function BookingModal({
         onClose();
         navigate("/thank-you");
       } else {
-        const result = await res.json().catch(() => ({}));
         const emailIssue = result?.error === "email_not_configured" || result?.error === "email_delivery_failed";
         const description = emailIssue
           ? (t.lang === "ru" ? "Не удалось отправить письмо. Попробуйте связаться с нами по телефону." : "Email delivery is unavailable. Please contact us by phone.")
@@ -312,7 +327,7 @@ export function BookingModal({
                           <p className="text-xs font-semibold text-gray-600 mb-2">{b.vehicleClass}</p>
                           <div className="grid grid-cols-2 gap-1.5">
                             {classOptions.map(opt => (
-                              <button key={opt.key} type="button"
+                              <button key={opt.key} type="button" aria-pressed={pax.vehicleClass === opt.key}
                                 onClick={() => setPax(p => ({ ...p, vehicleClass: opt.key }))}
                                 className={`px-3 py-2 rounded-lg text-xs font-semibold border transition-colors ${
                                   pax.vehicleClass === opt.key
@@ -332,6 +347,15 @@ export function BookingModal({
                     )}
                   </AnimatePresence>
                 </div>
+
+                {startingEur !== undefined && (
+                  <div role="status" className="rounded-xl bg-amber-50 px-4 py-3 text-sm text-gray-800">
+                    <strong>{t.lang === "ru" ? "За машину от" : "Per car starting at"} {roundedByn(startingEur, rate.bynPerEur).toLocaleString(t.lang === "ru" ? "ru-BY" : "en-GB")} BYN</strong>
+                    <p className="mt-1 text-xs leading-relaxed">{t.lang === "ru"
+                      ? "Оплата только в BYN. По заявке водитель подтвердит итоговую цену до выезда. Укажите крупный багаж и время ночной подачи в комментарии."
+                      : "Pay in BYN only. On request, your driver will confirm the final fare before departure. Include any large bags and overnight pickup time in the comments."}</p>
+                  </div>
+                )}
 
                 {/* Contact form */}
                 <form id={bookingFormId} onSubmit={handleSubmit} className="space-y-4">

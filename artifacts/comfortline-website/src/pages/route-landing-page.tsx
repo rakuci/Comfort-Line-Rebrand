@@ -161,6 +161,7 @@ export function RouteLandingPage({ data }: Props) {
   const relatedRoutes = data.relatedRoutes || RELATED_ROUTES[data.seo.pathRu] || [];
   const isRu = lang === "ru";
   const fares = routeFares[data.seo.pathEn];
+  const chooseFare = ["/minsk-vilnius-transfer", "/riga-transfer", "/warsaw-transfer"].includes(data.seo.pathEn);
   const rate = useFareRate(Boolean(fares));
   const seoTitle = isRu ? data.seo.titleRu : data.seo.titleEn;
   const seoDesc = isRu ? data.seo.descRu : data.seo.descEn;
@@ -246,7 +247,7 @@ export function RouteLandingPage({ data }: Props) {
               </div>
             ))}
           </div>
-          <RouteFareTable rate={rate} lang={lang} cityRoute={data.seo.pathEn} from={c.prefilledFrom} to={c.prefilledTo} />
+          <RouteFareTable rate={rate} lang={lang} cityRoute={data.seo.pathEn} from={c.prefilledFrom} to={c.prefilledTo} bookingDestination={chooseFare ? c.prefilledTo : undefined} />
           <div className="mt-8">
             <button
               onClick={() => window.dispatchEvent(new CustomEvent("open-booking-modal", {
@@ -254,12 +255,12 @@ export function RouteLandingPage({ data }: Props) {
               }))}
               className="inline-flex w-full sm:w-auto min-h-11 items-center justify-center gap-2 px-6 sm:px-8 py-3.5 rounded-xl bg-primary text-primary-foreground font-bold text-sm hover:opacity-90 transition-opacity motion-reduce:transition-none shadow-lg shadow-primary/20 cursor-pointer"
             >
-              {isRu ? "Забронировать трансфер" : "Book transfer"}
+              {chooseFare ? `${isRu ? "Заказать" : "Book"} ${c.prefilledFrom} → ${c.prefilledTo}` : isRu ? "Забронировать трансфер" : "Book transfer"}
               <ArrowRight className="h-4 w-4" />
             </button>
-            {data.showReverseBooking && (
+            {(data.showReverseBooking || chooseFare) && (
               <button onClick={() => window.dispatchEvent(new CustomEvent("open-booking-modal", { detail: { prefilledFrom: c.prefilledTo, prefilledTo: c.prefilledFrom } }))} className="mt-3 sm:mt-0 sm:ml-3 inline-flex w-full sm:w-auto min-h-11 items-center justify-center gap-2 px-6 py-3.5 rounded-xl border border-primary text-primary font-bold text-sm hover:bg-primary/10 transition-colors">
-                {isRu ? "Обратный трансфер" : "Book reverse transfer"}
+                {chooseFare ? `${isRu ? "Заказать" : "Book"} ${c.prefilledTo} → ${c.prefilledFrom}` : isRu ? "Обратный трансфер" : "Book reverse transfer"}
               </button>
             )}
           </div>

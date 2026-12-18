@@ -103,7 +103,7 @@ export function Footer() {
 
           {/* Navigation Links */}
           <div>
-            <h4 className="font-bold text-foreground mb-6">{f.navHeading}</h4>
+            <h2 className="font-bold text-foreground mb-6">{f.navHeading}</h2>
             <ul className="space-y-3 text-sm text-muted-foreground">
               {f.navLinks.map((label, i) => (
                 <li key={i}><a href={getHomeSectionHref(lang, navSections[i])} className="hover:text-primary transition-colors">{label}</a></li>
@@ -115,7 +115,7 @@ export function Footer() {
 
           {/* Services */}
           <div>
-            <h4 className="font-bold text-foreground mb-6">{f.servicesHeading}</h4>
+            <h2 className="font-bold text-foreground mb-6">{f.servicesHeading}</h2>
             <ul className="space-y-3 text-sm text-muted-foreground">
               {f.serviceLinks.map((link, i) => (
                 <li key={i}><a href={link.href} className="hover:text-primary transition-colors">{link.label}</a></li>
@@ -131,7 +131,7 @@ export function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="font-bold text-foreground mb-6">{f.contactsHeading}</h4>
+            <h2 className="font-bold text-foreground mb-6">{f.contactsHeading}</h2>
             <ul className="space-y-4 text-sm text-muted-foreground">
               <li className="flex items-start gap-3">
                 <PhoneCall className="h-5 w-5 text-primary shrink-0" />

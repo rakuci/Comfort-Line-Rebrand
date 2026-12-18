@@ -1,3 +1,4 @@
+import { gtagEvent } from "@/lib/gtag";
 import { RouteFareTable } from "@/components/RouteFareTable";
 import { roundedByn, routeFares } from "@/data/route-fares";
 import { useFareRate } from "@/hooks/use-fare-rate";
@@ -56,6 +57,47 @@ function VilniusAirportBudget({ lang }: { lang: "ru" | "en" }) {
 function WarsawArticleFares({ lang }: { lang: "ru" | "en" }) {
   const rate = useFareRate();
   return <RouteFareTable lang={lang} cityRoute="/warsaw-transfer" from={lang === "ru" ? "Минск" : "Minsk"} to={lang === "ru" ? "Варшава" : "Warsaw"} rate={rate} />;
+}
+
+const guideRoutes = {
+  vilnius_city: ["/трансфер-минск-вильнюс", "/minsk-vilnius-transfer", "Вильнюс", "Vilnius city"],
+  vilnius_airport: ["/трансфер-минск-вильнюс-аэропорт", "/minsk-vilnius-airport", "Аэропорт Вильнюса (VNO)", "Vilnius Airport (VNO)"],
+  warsaw_city: ["/трансфер-варшава", "/warsaw-transfer", "Варшава", "Warsaw"],
+  riga_city: ["/трансфер-рига", "/riga-transfer", "Рига", "Riga"],
+} as const;
+
+const guideGroups = {
+  border: ["vilnius_city", "vilnius_airport"],
+  customs: ["vilnius_city", "vilnius_airport", "warsaw_city", "riga_city"],
+  cash: ["vilnius_city", "riga_city"],
+} as const;
+
+function GuideRoutes({ group }: { group: keyof typeof guideGroups }) {
+  const { lang } = useLang();
+  const ru = lang === "ru";
+  const minsk = ru ? "Минск" : "Minsk";
+  const directions = group === "cash" ? ["inbound", "outbound"] : ["outbound"];
+  return (
+    <nav className="my-8 rounded-2xl border border-primary/30 bg-primary/5 p-5"
+      aria-label={ru ? "Трансферы и цены" : "Transfers and fares"}>
+      <p className="font-semibold">{ru ? "Выберите маршрут, чтобы узнать цену" : "Choose a route to see fares"}</p>
+      <div className="mt-3 grid gap-3 sm:grid-cols-2">
+        {directions.map(direction => guideGroups[group].map(id => {
+          const [pathRu, pathEn, cityRu, cityEn] = guideRoutes[id];
+          const city = ru ? cityRu : cityEn;
+          const inbound = direction === "inbound";
+          const href = (ru ? pathRu : pathEn) + (inbound ? "#return" : "");
+          return (
+            <a key={href} href={href}
+              onClick={() => gtagEvent("guide_route_click", { guide: group, route_id: id, direction, language: lang })}
+              className="flex min-h-12 items-center rounded-xl border border-primary/40 bg-card px-4 py-3 text-sm font-semibold text-primary hover:border-primary">
+              {inbound ? `${city} → ${minsk}` : `${minsk} → ${city}`}
+            </a>
+          );
+        }))}
+      </div>
+    </nav>
+  );
 }
 
 function renderBlock(block: Block, idx: number) {
@@ -196,6 +238,8 @@ function renderBlock(block: Block, idx: number) {
       return <VilniusAirportBudget key={idx} lang={block.lang} />;
     case "warsawFares":
       return <WarsawArticleFares key={idx} lang={block.lang} />;
+    case "routeChoices":
+      return <GuideRoutes key={idx} group={block.group} />;
     case "liveQueue":
       return <BorderQueueWidget key={idx} />;
     case "borderChecker":
