@@ -81,6 +81,7 @@ const destinations = [
   { id: "vilnius_city", route: "/minsk-vilnius-transfer", names: ["Вильнюс", "Vilnius"] },
   { id: "vilnius_airport", route: "/minsk-vilnius-transfer", names: ["Аэропорт Вильнюса (VNO)", "Vilnius Airport (VNO)", "VNO"] },
   { id: "riga_city", route: "/riga-transfer", names: ["Рига", "Riga"] },
+  { id: "warsaw_airport", route: "/warsaw-transfer", names: ["Аэропорт Шопена (WAW)", "Warsaw Chopin Airport (WAW)", "WAW", "Аэропорт Варшавы-Шопен (WAW)", "Аэропорт Варшава-Шопен (WAW)"] },
   { id: "warsaw_city", route: "/warsaw-transfer", names: ["Варшава", "Warsaw"] },
 ];
 

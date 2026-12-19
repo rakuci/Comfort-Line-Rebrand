@@ -44,8 +44,8 @@ test("all real RU/EN transfer, fleet, blog and other image plans fit without los
 
 test("long Warsaw airport titles wrap; localized identities and filenames do not change", () => {
   const titles = {
-    ru: "Индивидуальный трансфер Минск — Аэропорт Варшавы Шопен",
-    en: "Private Transfer Minsk — Warsaw Chopin Airport (WAW)",
+    ru: "Трансфер Минск — аэропорт Шопена в Варшаве (WAW)",
+    en: "Minsk to Warsaw Chopin Airport (WAW) private transfer",
   };
   for (const lang of ["ru", "en"]) {
     const image = images.find((image) => image.imagePath === `/og/minsk-warsaw-airport-${lang}.jpg`);

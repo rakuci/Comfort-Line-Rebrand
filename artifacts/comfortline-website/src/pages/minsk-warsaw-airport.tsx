@@ -20,11 +20,11 @@ const fareRoute = "/warsaw-transfer";
 const content = {
   ru: {
     badge: "Индивидуальный трансфер-такси",
-    title: "Индивидуальный трансфер Минск — Аэропорт Варшавы Шопен",
-    subtitle: "Комфортное такси из Минска до аэропорта WAW по фиксированной цене. Опытный водитель, помощь на границе Беларусь–Польша, подача от двери.",
+    title: "Трансфер Минск — аэропорт Шопена в Варшаве (WAW)",
+    subtitle: "Для поездки из Минска укажите адрес, номер рейса и время вылета по Варшаве. Если прилетаете в WAW, выберите обратный маршрут и сообщите время прилёта.",
     stats: [
       { label: "Расстояние", value: "~550 км" },
-      { label: "Время в пути", value: "6–10 ч" },
+      { label: "Граница", value: "Время меняется" },
       { label: "Класс авто", value: "Комфорт / Бизнес" },
       { label: "Подача машины", value: "До двери" },
     ],
@@ -32,35 +32,34 @@ const content = {
     steps: [
       { icon: MapPin, title: "Подача от двери", desc: "Водитель приедет к вашему адресу в Минске точно в назначенное время." },
       { icon: ShieldCheck, title: "Граница Беларусь–Польша", desc: "Водитель знает все КПП, отслеживает очереди и выбирает оптимальный пропускной пункт." },
-      { icon: Plane, title: "Прибытие в аэропорт", desc: "Доставим прямо к нужному терминалу — Т1 (Chopin) или иному — с запасом до вылета." },
+      { icon: Plane, title: "Прибытие в аэропорт", desc: "Водитель высадит вас у зоны вылета WAW. Стойку регистрации проверьте по номеру рейса на табло." },
     ],
     airportTitle: "Аэропорт Варшавы Шопен (WAW)",
     airportInfo: [
       { label: "Полное название", value: "Аэропорт Варшавы им. Фредерика Шопена" },
       { label: "IATA код", value: "WAW" },
       { label: "Адрес", value: "Żwirki i Wigury 1, 00-906 Варшава, Польша" },
-      { label: "Терминалы", value: "Терминал А (международные) и Терминал B (Schengen)" },
+      { label: "Высадка", value: "Зона вылета WAW" },
       { label: "Основные авиакомпании", value: "LOT, Ryanair, Wizz Air, Lufthansa, British Airways, Emirates" },
-      { label: "До центра Варшавы", value: "Поезд SKM (20 мин), метро S2 (30 мин), такси (25–40 мин)" },
+      { label: "При встрече", value: "Сообщите номер рейса" },
     ],
     altTitle: "Также обслуживаем",
     photosTitle: "Аэропорт в фото",
     photos: [
       { src: "/img/warsaw/chopin-terminal.png", caption: "Терминал аэропорта Шопен (WAW)" },
-      { src: "/img/warsaw/chopin-international.png", caption: "Международный терминал" },
+      { src: "/img/warsaw/chopin-international.png", caption: "Аэропорт имени Шопена" },
     ],
     tipsTitle: "Важно знать перед поездкой",
     tips: [
-      "Граница Беларусь–Польша: среднее время 3–8 часов. В пиковые дни — до 12 часов.",
-      "Рекомендуем выезжать с запасом 8–10 часов до вылета.",
+      "Уточните у авиакомпании время окончания регистрации и приёма багажа. От него отсчитайте время на дорогу, остановки и границу.",
+      "Для утреннего рейса сравните два варианта — ночной выезд из Минска или приезд в Варшаву накануне.",
       "Уточняйте: рейс из Варшавы-Шопен (WAW) или Варшавы-Модлин (WMI) — это разные аэропорты.",
-      "Терминал A — для рейсов за пределы Шенгена. Терминал B — рейсы внутри Шенгена.",
-      "Бесплатная парковка первые 15 минут (для высадки).",
-      "В Терминале A работает ресторан открытый 24/7.",
+      "Если поездка начинается до полуночи, в заявке выберите дату подачи машины в Минске. Дату рейса укажите отдельно.",
+
     ],
     whyTitle: "Почему ComfortLine — индивидуальный трансфер, а не автобус",
     whyItems: [
-      "Фиксированная цена без счётчика и скрытых доплат",
+      "Стоимость за машину с подтверждением до выезда",
       "Опытный водитель, знающий все погранпереходы",
       "Детские кресла по запросу",
       "Встреча с табличкой при обратном трансфере",
@@ -71,11 +70,11 @@ const content = {
     faqs: [
       {
         question: "Сколько стоит индивидуальный трансфер-такси из Минска до аэропорта Варшавы Шопен?",
-        answer: "Стоимость рассчитывается индивидуально и зависит от класса автомобиля, количества пассажиров и даты поездки. Итоговая цена фиксируется при бронировании — никакого счётчика и скрытых доплат. Оставьте заявку или позвоните нам, и менеджер назовёт точную стоимость.",
+        answer: "От 399 € за машину в одну сторону. Сумма в евро приведена для справки. Оплата только в BYN. Цена зависит от даты, адреса и класса машины. По запросу водитель подтвердит итоговую сумму до выезда.",
       },
       {
         question: "Сколько времени занимает такси из Минска до аэропорта Варшавы?",
-        answer: "В среднем 6–10 часов. Большую часть этого времени занимает ожидание на границе Беларусь–Польша (3–8 часов, в пиковые дни — до 12 часов). Расстояние Минск–Варшава составляет около 550 км. Рекомендуем выезжать за 8–10 часов до вылета.",
+        answer: "Расстояние составляет около 550 км. К времени в пути добавьте остановки и ожидание на границе. Перед выездом уточните очередь у водителя. Если опоздание на рейс критично, рассмотрите ночёвку в Варшаве.",
       },
       {
         question: "Как заказать индивидуальный трансфер-такси Минск–Варшава?",
@@ -83,11 +82,11 @@ const content = {
       },
       {
         question: "Включена ли помощь на границе Беларусь–Польша в стоимость трансфера?",
-        answer: "Да. Водитель отслеживает ситуацию на всех погранпереходах в режиме реального времени и выбирает оптимальный КПП. Мы на связи 24/7 на протяжении всей поездки.",
+        answer: "Водитель учитывает очереди при выборе доступного перехода. Время проверки зависит от пограничных служб.",
       },
       {
         question: "Чем отличается аэропорт Шопен (WAW) от аэропорта Модлин (WMI)?",
-        answer: "Это два разных аэропорта. Аэропорт Шопен (WAW) расположен в 10 км от центра Варшавы и обслуживает большинство авиакомпаний: LOT, Lufthansa, Emirates, British Airways, Ryanair. Аэропорт Модлин (WMI) — в 35 км к северу от Варшавы, используется преимущественно Ryanair и Wizz Air. Обязательно уточните, откуда вылетает ваш рейс.",
+        answer: "WAW — аэропорт имени Шопена, WMI — Модлин. Проверьте код в билете на каждый рейс. Обратный вылет может быть из другого аэропорта.",
       },
       {
         question: "Можно ли взять детское кресло или перевезти крупный багаж?",
@@ -101,47 +100,46 @@ const content = {
   },
   en: {
     badge: "Private Transfer",
-    title: "Private Transfer Minsk — Warsaw Chopin Airport (WAW)",
-    subtitle: "Door-to-door taxi from Minsk to Warsaw Chopin Airport. Fixed price, professional driver, real-time border assistance.",
+    title: "Minsk to Warsaw Chopin Airport (WAW) private transfer",
+    subtitle: "For a taxi from Minsk, send your pickup address, flight number and departure time in Warsaw local time. Flying into WAW? Select the return direction and include your arrival time.",
     stats: [
       { label: "Distance", value: "~550 km" },
-      { label: "Travel time", value: "6–10 hrs" },
+      { label: "Border wait", value: "Varies" },
       { label: "Vehicle class", value: "Comfort / Business" },
       { label: "Pickup", value: "Door-to-door" },
     ],
     howTitle: "How your private transfer from Minsk to Warsaw works",
     steps: [
       { icon: MapPin, title: "Door pickup", desc: "Your driver arrives at your Minsk address exactly on time." },
-      { icon: ShieldCheck, title: "Belarus–Poland border", desc: "Your driver monitors all border checkpoints in real time and selects the fastest crossing." },
-      { icon: Plane, title: "Airport arrival", desc: "Delivered directly to the correct terminal at Chopin Airport with time to spare." },
+      { icon: ShieldCheck, title: "Belarus–Poland border", desc: "Your driver checks current queues when choosing a crossing." },
+      { icon: Plane, title: "Airport arrival", desc: "Your driver drops you at WAW departures. Find your check-in desk by flight number on the board." },
     ],
     airportTitle: "Warsaw Chopin Airport (WAW)",
     airportInfo: [
       { label: "Full name", value: "Warsaw Frederic Chopin Airport" },
       { label: "IATA code", value: "WAW" },
       { label: "Address", value: "Żwirki i Wigury 1, 00-906 Warsaw, Poland" },
-      { label: "Terminals", value: "Terminal A (international) and Terminal B (Schengen)" },
+      { label: "Drop-off", value: "WAW departures" },
       { label: "Main airlines", value: "LOT, Ryanair, Wizz Air, Lufthansa, British Airways, Emirates" },
-      { label: "City transfer", value: "SKM train (20 min), S2 metro (30 min), taxi (25–40 min)" },
+      { label: "For pickups", value: "Send flight number" },
     ],
     altTitle: "We also serve",
     photosTitle: "Airport Gallery",
     photos: [
       { src: "/img/warsaw/chopin-terminal.png", caption: "Warsaw Chopin Airport terminal (WAW)" },
-      { src: "/img/warsaw/chopin-international.png", caption: "International terminal" },
+      { src: "/img/warsaw/chopin-international.png", caption: "Chopin Airport" },
     ],
     tipsTitle: "What to know before your trip",
     tips: [
-      "Belarus–Poland border crossing: average 3–8 hours. Can be up to 12 hours on peak days.",
-      "We recommend departing 8–10 hours before your flight.",
+      "Work back from your airline’s check-in and bag drop deadlines. Allow separately for driving, breaks and the border queue.",
+      "For a morning flight, compare an overnight drive with arriving in Warsaw the day before.",
       "Check carefully: is your flight from Warsaw Chopin (WAW) or Warsaw Modlin (WMI)? They are different airports.",
-      "Terminal A handles non-Schengen routes. Terminal B handles Schengen flights.",
-      "Free parking for the first 15 minutes (drop-off zone).",
-      "A 24/7 restaurant is available in Terminal A.",
+      "If pickup is before midnight, select the date you leave Minsk and add the flight date separately.",
+
     ],
     whyTitle: "Why choose a private transfer instead of a coach",
     whyItems: [
-      "Fixed price — no meter, no hidden extras",
+      "A fare per vehicle confirmed before departure",
       "Driver experienced in all Belarus–Poland border crossings",
       "Child seats available on request",
       "Name-board meet & greet for return transfers",
@@ -152,11 +150,11 @@ const content = {
     faqs: [
       {
         question: "How much does a private transfer from Minsk to Warsaw Chopin Airport cost?",
-        answer: "The price depends on the vehicle class, number of passengers, and travel date. You receive a fixed quote at booking — no meter, no hidden charges. Submit a request or call +375 (44) 762-06-49 for an exact price.",
+        answer: "One-way fares start at €399 per vehicle. Euros are for reference. Payment is in BYN only. Your date, pickup address and vehicle class affect the price. On request, your driver will confirm the final amount before departure.",
       },
       {
         question: "How long does the taxi ride from Minsk to Warsaw Chopin Airport take?",
-        answer: "On average 6–10 hours. Most of this time is spent at the Belarus–Poland border crossing (3–8 hours on normal days, up to 12 hours during peak periods). The Minsk–Warsaw distance is approximately 550 km. We recommend departing at least 8–10 hours before your flight.",
+        answer: "The drive covers about 550 km. Allow extra time for stops and border checks. Ask your driver about queues before leaving. For a flight you cannot afford to miss, consider staying in Warsaw overnight.",
       },
       {
         question: "How do I book a private transfer from Minsk to Warsaw?",
@@ -164,11 +162,11 @@ const content = {
       },
       {
         question: "Is border assistance at Belarus–Poland included in the transfer price?",
-        answer: "Yes. Your driver monitors all border crossing queues in real time and selects the fastest checkpoint. Our team is available 24/7 throughout the journey.",
+        answer: "Your driver considers queues when choosing an available crossing. Border authorities determine how long checks take.",
       },
       {
         question: "What is the difference between Warsaw Chopin Airport (WAW) and Warsaw Modlin Airport (WMI)?",
-        answer: "They are two separate airports. Chopin Airport (WAW) is 10 km from central Warsaw and handles most airlines: LOT, Lufthansa, Emirates, British Airways, and Ryanair. Modlin Airport (WMI) is 35 km north of Warsaw and is used primarily by Ryanair and Wizz Air. Please verify your departure airport before booking.",
+        answer: "WAW is Chopin Airport and WMI is Modlin. Check the code for each leg of your trip, as your return flight may use a different airport.",
       },
       {
         question: "Can I request a child seat or transport oversized luggage?",
@@ -214,10 +212,10 @@ function WarsawAirportSeo({ rate }: { rate: ReturnType<typeof useFareRate> }) {
 
   return (
     <Seo
-      titleRu="Индивидуальный трансфер-такси Минск — Аэропорт Варшавы Шопен"
-      titleEn="Private Transfer Minsk to Warsaw Chopin Airport (WAW)"
-      descRu="Индивидуальный трансфер-такси из Минска в аэропорт Варшавы Шопен (WAW). Фиксированная цена, опытный водитель, помощь на границе Беларусь–Польша. ~550 км."
-      descEn="Private taxi transfer from Minsk to Warsaw Chopin Airport (WAW). Fixed price, professional driver, Belarus–Poland border assistance included. ~550 km, 6–10 hrs."
+      titleRu="Трансфер Минск — аэропорт Шопена в Варшаве (WAW) от 399 €"
+      titleEn="Minsk to Warsaw Chopin Airport (WAW) | Private Taxi"
+      descRu="Такси из Минска в аэропорт Шопена и обратно от 399 € за машину. Выберите класс авто и согласуйте выезд к рейсу с учётом границы. Оплата только в BYN."
+      descEn="Book a private transfer between Minsk and Warsaw Chopin Airport (WAW) starting at €399 per car. Plan pickup around your flight and the border. Pay in BYN only."
       pathRu="/трансфер-минск-варшава-шопен"
       pathEn="/minsk-warsaw-airport"
       keywordsRu="минск варшава индивидуальный трансфер такси, трансфер минск варшава, трансфер минск варшава аэропорт, такси минск варшава шопен, waw трансфер, индивидуальный трансфер минск варшава шопен, такси минск варшава цена"
@@ -233,19 +231,14 @@ function WarsawAirportSeo({ rate }: { rate: ReturnType<typeof useFareRate> }) {
       jsonLd={[
         taxiServiceJsonLd({
           lang,
-          name: isRu
-            ? "Индивидуальный трансфер-такси Минск — Аэропорт Варшавы Шопен (WAW)"
-            : "Private Transfer Minsk to Warsaw Chopin Airport (WAW)",
-          description: isRu
-            ? "Индивидуальный трансфер-такси из Минска в аэропорт Варшавы Шопен (WAW). Фиксированная цена, опытный водитель, помощь на границе Беларусь–Польша."
-            : "Private taxi transfer from Minsk to Warsaw Chopin Airport (WAW). Fixed price, professional driver, border assistance included.",
+          name: content[lang].title,
+          description: content[lang].subtitle,
           url: SITE_URL + (isRu ? "/трансфер-минск-варшава-шопен" : "/minsk-warsaw-airport"),
           priceFrom: roundedByn(routeFares[fareRoute]!.outbound[0], rate.bynPerEur),
           priceCurrency: "BYN",
           fromName: isRu ? "Минск" : "Minsk",
           toName: isRu ? "Аэропорт Варшавы Шопен (WAW)" : "Warsaw Chopin Airport (WAW)",
           distanceKm: "550",
-          durationIso: "PT8H",
         }),
         faqJsonLd(isRu ? faqsRu : faqsEn),
       ]}
@@ -258,6 +251,7 @@ export default function MinskWarsawAirportPage() {
   const rate = useFareRate();
   const c = content[lang];
   const isRu = lang === "ru";
+  const airport = isRu ? "Аэропорт Шопена (WAW)" : "Warsaw Chopin Airport (WAW)";
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -291,21 +285,12 @@ export default function MinskWarsawAirportPage() {
               </div>
             ))}
           </div>
-          <RouteFareTable rate={rate} lang={lang} cityRoute={fareRoute} from={isRu ? "Минск" : "Minsk"} to="WAW" />
-          <div className="mt-8">
-            <button
-              onClick={() => window.dispatchEvent(new CustomEvent("open-booking-modal", {
-                detail: {
-                  prefilledFrom: lang === "ru" ? "Минск" : "Minsk",
-                  prefilledTo: lang === "ru" ? "Аэропорт Варшавы-Шопен (WAW)" : "Warsaw Chopin Airport (WAW)",
-                }
-              }))}
-              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-primary text-primary-foreground font-bold text-sm hover:opacity-90 transition-opacity shadow-lg shadow-primary/20 cursor-pointer"
-            >
-              {lang === "ru" ? "Забронировать трансфер" : "Book transfer"}
-              <ArrowRight className="h-4 w-4" />
-            </button>
-          </div>
+          <RouteFareTable rate={rate} lang={lang} cityRoute={fareRoute}
+            from={isRu ? "Минск" : "Minsk"} to="WAW" bookingDestination={airport} />
+          <a className="mt-5 inline-block text-sm text-primary underline underline-offset-4"
+            href={isRu ? "/блог/аэропорт-варшавы-вав" : "/blog/warsaw-chopin-airport-guide-from-belarus"}>
+            {isRu ? "Как спланировать выезд из Минска и встречу в WAW" : "Planning your departure from Minsk and pickup at WAW"}
+          </a>
         </div>
       </div>
 
@@ -513,7 +498,7 @@ export default function MinskWarsawAirportPage() {
               onClick={() => window.dispatchEvent(new CustomEvent("open-booking-modal", {
                 detail: {
                   prefilledFrom: lang === "ru" ? "Минск" : "Minsk",
-                  prefilledTo: lang === "ru" ? "Аэропорт Варшава-Шопен (WAW)" : "Warsaw Chopin Airport (WAW)",
+                  prefilledTo: airport,
                 }
               }))}
               className="inline-block px-10 py-3.5 rounded-xl bg-primary text-primary-foreground font-bold text-sm hover:opacity-90 transition-opacity shadow-lg shadow-primary/20 cursor-pointer"

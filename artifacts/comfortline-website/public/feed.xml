@@ -9,13 +9,23 @@
     <description>Гайды, лайфхаки и аналитика о трансферах из Минска в аэропорты ЕС, прохождении границы Беларусь–Литва и поездках по Европе. Опыт водителей ComfortLine с 2015 года.</description>
     <language>ru</language>
     <copyright>© ComfortLine</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
     <ttl>1440</ttl>
     <image>
       <url>https://comfortline.by/favicon-512.png</url>
       <title>ComfortLine</title>
       <link>https://comfortline.by/</link>
     </image>
+
+    <item>
+      <title>Из Минска в аэропорт Шопена (WAW)</title>
+      <link>https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82-%D0%B2%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D1%8B-%D0%B2%D0%B0%D0%B2</link>
+      <guid isPermaLink="true">https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82-%D0%B2%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D1%8B-%D0%B2%D0%B0%D0%B2</guid>
+      <pubDate>Wed, 20 May 2026 00:00:00 GMT</pubDate>
+      <dcterms:modified>2026-12-19T00:00:00Z</dcterms:modified>
+      <category>Аэропорт</category>
+      <description>Как выбрать время выезда из Минска в аэропорт Шопена, проверить код WAW или WMI в билете и договориться о встрече с водителем по прилёте.</description>
+    </item>
 
     <item>
       <title>Наличные в Беларусь: есть ли лимит €60?</title>
@@ -175,16 +185,6 @@
       <dcterms:modified>2026-06-01T00:00:00Z</dcterms:modified>
       <category>Советы</category>
       <description>Расписание и цены автобусов и маршруток Минск — Варшава (аэропорты Модлин WMI и Шопен WAW) и Минск — Вильнюс в 2026.</description>
-    </item>
-
-    <item>
-      <title>Аэропорт Варшавы WAW: гайд</title>
-      <link>https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82-%D0%B2%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D1%8B-%D0%B2%D0%B0%D0%B2</link>
-      <guid isPermaLink="true">https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82-%D0%B2%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D1%8B-%D0%B2%D0%B0%D0%B2</guid>
-      <pubDate>Wed, 20 May 2026 00:00:00 GMT</pubDate>
-      <dcterms:modified>2026-05-20T00:00:00Z</dcterms:modified>
-      <category>Аэропорт</category>
-      <description>Всё об аэропорте Варшавы Фредерик Шопен (WAW) для путешественников из Беларуси: терминалы, регистрация, транзит, где встречают водители.</description>
     </item>
 
     <item>

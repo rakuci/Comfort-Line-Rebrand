@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://comfortline.by/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
         <image:loc>https://comfortline.by/opengraph.jpg</image:loc>
       </image:image>
@@ -17,14 +17,14 @@
   </url>
   <url>
     <loc>https://comfortline.by/en</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/"/>
   </url>
   <url>
     <loc>https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D1%8E%D1%81-%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
         <image:loc>https://comfortline.by/car-mercedes-e.webp</image:loc>
       </image:image>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://comfortline.by/minsk-vilnius-airport</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
         <image:loc>https://comfortline.by/car-mercedes-e.webp</image:loc>
       </image:image>
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%B2%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D0%B0-%D1%88%D0%BE%D0%BF%D0%B5%D0%BD</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
         <image:loc>https://comfortline.by/car-kia-carnival.webp</image:loc>
       </image:image>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://comfortline.by/minsk-warsaw-airport</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image>
         <image:loc>https://comfortline.by/car-kia-carnival.webp</image:loc>
       </image:image>
@@ -552,14 +552,14 @@
   </url>
   <url>
     <loc>https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82-%D0%B2%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D1%8B-%D0%B2%D0%B0%D0%B2</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82-%D0%B2%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D1%8B-%D0%B2%D0%B0%D0%B2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/blog/warsaw-chopin-airport-guide-from-belarus"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82-%D0%B2%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D1%8B-%D0%B2%D0%B0%D0%B2"/>
   </url>
   <url>
     <loc>https://comfortline.by/blog/warsaw-chopin-airport-guide-from-belarus</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82-%D0%B2%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D1%8B-%D0%B2%D0%B0%D0%B2"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/blog/warsaw-chopin-airport-guide-from-belarus"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D0%B1%D0%BB%D0%BE%D0%B3/%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82-%D0%B2%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D1%8B-%D0%B2%D0%B0%D0%B2"/>
@@ -1187,77 +1187,77 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80%D1%8B-%D0%BF%D0%BE-%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0%D0%BC-%D0%B1%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%B8"/>
   </url>
   <url>
-      <loc>https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D0%BD</loc>
-      <lastmod>2026-12-09</lastmod>
-      <image:image><image:loc>https://comfortline.by/img/estonia/minsk-tallinn-transfer.webp</image:loc></image:image>
-      <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D0%BD"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-tallinn-transfer"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D0%BD"/>
-    </url>
+    <loc>https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D0%BD</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://comfortline.by/img/estonia/minsk-tallinn-transfer.webp</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D0%BD"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-tallinn-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D0%BD"/>
+  </url>
   <url>
-      <loc>https://comfortline.by/minsk-tallinn-transfer</loc>
-      <lastmod>2026-12-09</lastmod>
-      <image:image><image:loc>https://comfortline.by/img/estonia/minsk-tallinn-transfer.webp</image:loc></image:image>
-      <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D0%BD"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-tallinn-transfer"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D0%BD"/>
-    </url>
+    <loc>https://comfortline.by/minsk-tallinn-transfer</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://comfortline.by/img/estonia/minsk-tallinn-transfer.webp</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D0%BD"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-tallinn-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D0%BD"/>
+  </url>
   <url>
-      <loc>https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D1%80%D1%82%D1%83</loc>
-      <lastmod>2026-12-09</lastmod>
-      <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D1%80%D1%82%D1%83"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-tartu-transfer"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D1%80%D1%82%D1%83"/>
-    </url>
+    <loc>https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D1%80%D1%82%D1%83</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D1%80%D1%82%D1%83"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-tartu-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D1%80%D1%82%D1%83"/>
+  </url>
   <url>
-      <loc>https://comfortline.by/minsk-tartu-transfer</loc>
-      <lastmod>2026-12-09</lastmod>
-      <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D1%80%D1%82%D1%83"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-tartu-transfer"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D1%80%D1%82%D1%83"/>
-    </url>
+    <loc>https://comfortline.by/minsk-tartu-transfer</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D1%80%D1%82%D1%83"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-tartu-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D1%82%D0%B0%D1%80%D1%82%D1%83"/>
+  </url>
   <url>
-      <loc>https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BD%D0%B0%D1%80%D0%B2%D0%B0</loc>
-      <lastmod>2026-12-09</lastmod>
-      <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BD%D0%B0%D1%80%D0%B2%D0%B0"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-narva-transfer"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BD%D0%B0%D1%80%D0%B2%D0%B0"/>
-    </url>
+    <loc>https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BD%D0%B0%D1%80%D0%B2%D0%B0</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BD%D0%B0%D1%80%D0%B2%D0%B0"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-narva-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BD%D0%B0%D1%80%D0%B2%D0%B0"/>
+  </url>
   <url>
-      <loc>https://comfortline.by/minsk-narva-transfer</loc>
-      <lastmod>2026-12-09</lastmod>
-      <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BD%D0%B0%D1%80%D0%B2%D0%B0"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-narva-transfer"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BD%D0%B0%D1%80%D0%B2%D0%B0"/>
-    </url>
+    <loc>https://comfortline.by/minsk-narva-transfer</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BD%D0%B0%D1%80%D0%B2%D0%B0"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-narva-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BD%D0%B0%D1%80%D0%B2%D0%B0"/>
+  </url>
   <url>
-      <loc>https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BF%D1%8F%D1%80%D0%BD%D1%83</loc>
-      <lastmod>2026-12-09</lastmod>
-      <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BF%D1%8F%D1%80%D0%BD%D1%83"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-parnu-transfer"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BF%D1%8F%D1%80%D0%BD%D1%83"/>
-    </url>
+    <loc>https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BF%D1%8F%D1%80%D0%BD%D1%83</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BF%D1%8F%D1%80%D0%BD%D1%83"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-parnu-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BF%D1%8F%D1%80%D0%BD%D1%83"/>
+  </url>
   <url>
-      <loc>https://comfortline.by/minsk-parnu-transfer</loc>
-      <lastmod>2026-12-09</lastmod>
-      <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BF%D1%8F%D1%80%D0%BD%D1%83"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-parnu-transfer"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BF%D1%8F%D1%80%D0%BD%D1%83"/>
-    </url>
+    <loc>https://comfortline.by/minsk-parnu-transfer</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BF%D1%8F%D1%80%D0%BD%D1%83"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-parnu-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BF%D1%8F%D1%80%D0%BD%D1%83"/>
+  </url>
   <url>
-      <loc>https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BA%D0%BE%D1%85%D1%82%D0%BB%D0%B0-%D1%8F%D1%80%D0%B2%D0%B5</loc>
-      <lastmod>2026-12-09</lastmod>
-      <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BA%D0%BE%D1%85%D1%82%D0%BB%D0%B0-%D1%8F%D1%80%D0%B2%D0%B5"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-kohtla-jarve-transfer"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BA%D0%BE%D1%85%D1%82%D0%BB%D0%B0-%D1%8F%D1%80%D0%B2%D0%B5"/>
-    </url>
+    <loc>https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BA%D0%BE%D1%85%D1%82%D0%BB%D0%B0-%D1%8F%D1%80%D0%B2%D0%B5</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BA%D0%BE%D1%85%D1%82%D0%BB%D0%B0-%D1%8F%D1%80%D0%B2%D0%B5"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-kohtla-jarve-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BA%D0%BE%D1%85%D1%82%D0%BB%D0%B0-%D1%8F%D1%80%D0%B2%D0%B5"/>
+  </url>
   <url>
-      <loc>https://comfortline.by/minsk-kohtla-jarve-transfer</loc>
-      <lastmod>2026-12-09</lastmod>
-      <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BA%D0%BE%D1%85%D1%82%D0%BB%D0%B0-%D1%8F%D1%80%D0%B2%D0%B5"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-kohtla-jarve-transfer"/>
-      <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BA%D0%BE%D1%85%D1%82%D0%BB%D0%B0-%D1%8F%D1%80%D0%B2%D0%B5"/>
-    </url>
+    <loc>https://comfortline.by/minsk-kohtla-jarve-transfer</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BA%D0%BE%D1%85%D1%82%D0%BB%D0%B0-%D1%8F%D1%80%D0%B2%D0%B5"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comfortline.by/minsk-kohtla-jarve-transfer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comfortline.by/%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D1%81%D0%BA-%D0%BA%D0%BE%D1%85%D1%82%D0%BB%D0%B0-%D1%8F%D1%80%D0%B2%D0%B5"/>
+  </url>
   <url>
     <loc>https://comfortline.by/%D0%BF%D1%83%D1%82%D0%B5%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%8B</loc>
     <lastmod>2026-12-10</lastmod>

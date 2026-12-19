@@ -155,8 +155,8 @@ export default function MinskVilniusAirportPage() {
       <Seo
         titleRu="Трансфер Минск — аэропорт Вильнюса (VNO) | Цена такси"
         titleEn="Minsk to Vilnius Airport (VNO) | Private Taxi Transfer"
-        descRu="Такси из Минска в аэропорт Вильнюса (VNO) с подачей 24/7. Сравните цены за машину, укажите рейс и согласуйте время выезда. Оплата только в BYN."
-        descEn="Book a private taxi from Minsk to Vilnius Airport (VNO). Compare one-way fares per car, request 24/7 pickup and plan around your flight. Pay in BYN only."
+        descRu="Такси из Минска в аэропорт Вильнюса (VNO) от 249 € за машину. Подача 24/7, встреча по прилёте и расчёт времени выезда к рейсу. Оплата только в BYN."
+        descEn="Private taxi from Minsk to Vilnius Airport (VNO) starting at €249 per car. Arrange 24/7 pickup in Minsk or a return transfer from arrivals. Pay in BYN only."
         pathRu="/трансфер-минск-вильнюс-аэропорт"
         pathEn="/minsk-vilnius-airport"
         keywordsRu="трансфер минск вильнюс, трансфер минск аэропорт вильнюса, такси минск вильнюс аэропорт, vno трансфер, минск vilnius трансфер, заказ авто в аэропорт вильнюса"
@@ -202,6 +202,7 @@ export default function MinskVilniusAirportPage() {
           <p className="text-muted-foreground text-base md:text-lg max-w-2xl mb-6">
             {c.subtitle}
           </p>
+          <CityAirportLinks lang={lang} pathEn="/minsk-vilnius-airport" />
           <div className="mb-6 rounded-2xl border border-primary/30 bg-card p-5 sm:p-6">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
@@ -241,7 +242,6 @@ export default function MinskVilniusAirportPage() {
           >
             {isRu ? "Заказать обратный трансфер из аэропорта Вильнюса в Минск" : "Book a return transfer from Vilnius Airport to Minsk"}
           </button>
-          <CityAirportLinks lang={lang} pathEn="/minsk-vilnius-airport" />
           <RouteFareTable rate={rate} lang={lang} cityRoute={fareRoute} from={isRu ? "Минск" : "Minsk"} to="VNO" bookingDestination={isRu ? "Аэропорт Вильнюса (VNO)" : "Vilnius Airport (VNO)"} />
         </div>
       </div>
