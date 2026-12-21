@@ -1,15 +1,7 @@
 import { SiGoogle, SiTripadvisor } from "react-icons/si";
 import { useLang } from "@/context/language-context";
 import { gtagEvent } from "@/lib/gtag";
-
-const GOOGLE_REVIEW_URL =
-  "https://www.google.com/maps?cid=8221901216004637668";
-
-const YANDEX_REVIEW_URL =
-  "https://yandex.by/profile/225346737717";
-
-const TRIPADVISOR_REVIEW_URL =
-  "https://www.tripadvisor.com/Attraction_Review-g294448-d34505679-Reviews-ComfortLine-Minsk_Minsk_Region.html";
+import { GOOGLE_REVIEW_URL, TRIPADVISOR_REVIEW_URL, YANDEX_REVIEW_URL } from "@/seo/seo-config";
 
 function YandexIcon({
   className = "",
@@ -70,7 +62,7 @@ export function ReviewLinks({ variant = "buttons", className = "" }: ReviewLinks
             target="_blank"
             rel="noopener noreferrer"
             aria-label={label}
-            onClick={() => gtagEvent("contact", { event_category: "review", event_label: label })}
+            onClick={() => gtagEvent("review_profile_click", { platform: key })}
             className={`w-10 h-10 rounded-xl bg-muted flex items-center justify-center text-foreground transition-colors ${cls}`}
           >
             <Icon className="h-5 w-5" />
@@ -88,7 +80,7 @@ export function ReviewLinks({ variant = "buttons", className = "" }: ReviewLinks
           href={href}
           target="_blank"
           rel="noopener noreferrer"
-          onClick={() => gtagEvent("contact", { event_category: "review", event_label: label })}
+          onClick={() => gtagEvent("review_profile_click", { platform: key })}
           className={`inline-flex items-center gap-2 rounded-full border border-border bg-muted px-3.5 py-2 text-xs font-medium text-foreground transition-colors ${cls}`}
         >
           <Icon className="h-4 w-4" />

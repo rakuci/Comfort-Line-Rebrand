@@ -2,6 +2,15 @@ export const SITE_URL = "https://comfortline.by";
 
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/opengraph.jpg`;
 
+export const GOOGLE_REVIEW_URL =
+  "https://www.google.com/maps?cid=8221901216004637668";
+
+export const YANDEX_REVIEW_URL =
+  "https://yandex.by/profile/225346737717";
+
+export const TRIPADVISOR_REVIEW_URL =
+  "https://www.tripadvisor.com/Attraction_Review-g294448-d34505679-Reviews-ComfortLine-Minsk_Minsk_Region.html";
+
 export const BUSINESS = {
   name: "ComfortLine",
   legalName: "ComfortLine Transfer",
@@ -14,6 +23,9 @@ export const BUSINESS = {
   logo: `${SITE_URL}/favicon.svg`,
   image: `${SITE_URL}/opengraph.jpg`,
   sameAs: [
+    GOOGLE_REVIEW_URL,
+    TRIPADVISOR_REVIEW_URL,
+    YANDEX_REVIEW_URL,
     "https://t.me/+375447620649",
     "https://wa.me/375447620649",
     "https://www.instagram.com/transfer_comfortline/",

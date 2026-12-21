@@ -1,4 +1,4 @@
-import { BUSINESS, SITE_URL } from "./seo-config";
+import { BUSINESS, GOOGLE_REVIEW_URL, SITE_URL } from "./seo-config";
 
 export function localBusinessJsonLd(lang: "ru" | "en") {
   const description =
@@ -58,6 +58,7 @@ export function localBusinessJsonLd(lang: "ru" | "en") {
       geoRadius: 1500000,
     },
     sameAs: BUSINESS.sameAs,
+    hasMap: GOOGLE_REVIEW_URL,
     contactPoint: [
       {
         "@type": "ContactPoint",
